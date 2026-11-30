@@ -480,6 +480,8 @@ h1,h2,h3{font-family:var(--display);font-weight:400;letter-spacing:.01em;line-he
   text-decoration:none;transition:transform .15s ease,box-shadow .15s ease}
 .btn:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 var(--ink)} /* taste-skill-ignore: comic print offset + halftone, requested style */
 .btn:active{transform:translate(3px,3px);box-shadow:2px 2px 0 var(--ink)} /* taste-skill-ignore: comic print offset + halftone, requested style */
+.btn-alt{background:var(--paper)}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:16px 20px}
 
 /* Nav */
 .nav{background:var(--ink);color:var(--paper)}
@@ -673,7 +675,10 @@ h1,h2,h3{font-family:var(--display);font-weight:400;letter-spacing:.01em;line-he
       <p class="bubble">Ask the NerdVerse</p>
       <h1 id="h-hero">Who would win?</h1>
       <p class="lede">Three YouTube channels that drop heroes, armies and animals into impossible fights, then use real science to call the winner.</p>
-      <a class="btn" href="#science">Watch the latest episodes</a>
+      <div class="hero-ctas">
+        <a class="btn" href="#science">Watch the latest episodes</a>
+        <a class="btn btn-alt" href="ideas/">Suggest a fight</a>
+      </div>
       <div class="badges">
         <a href="#science"><img src="assets/logo-science.jpg" alt="NerdScience" width="400" height="400"></a>
         <a href="#history"><img src="assets/logo-history.jpg" alt="NerdHistory" width="400" height="400"></a>
