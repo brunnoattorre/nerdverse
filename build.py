@@ -26,6 +26,42 @@ UA = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit
       "Accept-Language": "en-US,en;q=0.9"}
 SITE = "https://nerdscienceofficial.com/"
 STORE = "https://nerdscience-official.myspreadshop.com"
+# Google Analytics 4 measurement ID ("G-..."), Google Tag Manager container ("GTM-...") and AdSense
+# publisher ID ("ca-pub-..."). All are public. While one is empty its tag is left off every page,
+# and ads.txt is not written. GA4 (G-LTV9J45537) runs as a Google tag inside the GTM container, so
+# GA_ID stays empty: setting it too would count every visit twice.
+GA_ID = ""
+GTM_ID = "GTM-TN7BPDQS"
+ADSENSE_CLIENT = ""
+# EEA, UK and Switzerland: consent starts denied there until the visitor answers Google's
+# consent message (set up in AdSense > Privacy & messaging); everywhere else it starts granted.
+CONSENT_REGIONS = ["AT", "BE", "BG", "HR", "CY", "CZ", "DK", "EE", "FI", "FR", "DE", "GR", "HU", "IS", "IE",
+                   "IT", "LV", "LI", "LT", "LU", "MT", "NL", "NO", "PL", "PT", "RO", "SK", "SI", "ES", "SE",
+                   "GB", "CH"]
+
+
+def site_tags():
+    """The analytics and ads tags every page carries in its <head>, with Consent Mode v2 set first."""
+    if not (GA_ID or GTM_ID or ADSENSE_CLIENT):
+        return ""
+    denied = {k: "denied" for k in ("ad_storage", "ad_user_data", "ad_personalization", "analytics_storage")}
+    granted = {k: "granted" for k in denied}
+    js = ("window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}"
+          f"gtag('consent','default',{json.dumps({**denied, 'region': CONSENT_REGIONS, 'wait_for_update': 500})});"
+          f"gtag('consent','default',{json.dumps(granted)});")
+    tags = ""
+    if GA_ID:
+        js += f"gtag('js',new Date());gtag('config','{GA_ID}');"
+        tags += f'<script async src="https://www.googletagmanager.com/gtag/js?id={GA_ID}"></script>\n'
+    if GTM_ID:  # after the consent defaults, so GTM's tags start from them too
+        js += ("dataLayer.push({'gtm.start':new Date().getTime(),event:'gtm.js'});")
+        tags += f'<script async src="https://www.googletagmanager.com/gtm.js?id={GTM_ID}"></script>\n'
+    if ADSENSE_CLIENT:
+        tags += (f'<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js'
+                 f'?client={ADSENSE_CLIENT}" crossorigin="anonymous"></script>\n')
+    return f"<script>{js}</script>\n{tags}"
+
+
 IMG = "https://image.spreadshirtmedia.com/image-server/v1"
 
 CHANNELS = [
@@ -412,7 +448,7 @@ def render(data, champ=None):
             .replace("%%PRODUCTS%%", products).replace("%%DESIGN%%", DESIGN).replace("%%STORE%%", STORE)
             .replace("%%BUILT%%", built).replace("%%CHAMP%%", champ_html(champ))
             .replace("%%TITLE%%", e(TITLE)).replace("%%DESC%%", e(DESC))
-            .replace("%%JSONLD%%", json_ld(data)).replace("%%SITE%%", SITE))
+            .replace("%%JSONLD%%", json_ld(data)).replace("%%SITE%%", SITE).replace("%%TAGS%%", site_tags()))
 
 
 TEMPLATE = '''<!doctype html>
@@ -420,7 +456,7 @@ TEMPLATE = '''<!doctype html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>%%TITLE%%</title>
+%%TAGS%%<title>%%TITLE%%</title>
 <meta name="description" content="%%DESC%%">
 <link rel="canonical" href="%%SITE%%">
 <meta property="og:type" content="website">
@@ -742,6 +778,7 @@ h1,h2,h3{font-family:var(--display);font-weight:400;letter-spacing:.01em;line-he
         <li><a href="/nerdhistory/">NerdHistory episodes</a></li>
         <li><a href="/nerdnature/">NerdNature episodes</a></li>
         <li><a href="%%STORE%%">Store</a></li>
+        <li><a href="/privacy/">Privacy</a></li>
       </ul>
       <p>Videos updated %%BUILT%%</p>
     </div>
@@ -782,7 +819,7 @@ def render_ideas():
     css = TEMPLATE[TEMPLATE.index("<style>") + 7:TEMPLATE.index("</style>")]
     cfg = json.dumps({"firebase": FIREBASE, "admins": ADMINS, "episodes": EPISODE_PATHS}).replace("</", "<\\/")
     return (IDEAS_TEMPLATE.replace("%%CSS%%", css).replace("%%CFG%%", cfg)
-            .replace("%%SITE%%", SITE).replace("%%STORE%%", STORE))
+            .replace("%%SITE%%", SITE).replace("%%STORE%%", STORE).replace("%%TAGS%%", site_tags()))
 
 
 IDEAS_TEMPLATE = '''<!doctype html>
@@ -790,7 +827,7 @@ IDEAS_TEMPLATE = '''<!doctype html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pick the next fight: NerdScience ideas board</title>
+%%TAGS%%<title>Pick the next fight: NerdScience ideas board</title>
 <meta name="description" content="Suggest a matchup for NerdScience, NerdHistory or NerdNature and vote for the ideas you want to see. A new Idea of the Month every month.">
 <link rel="canonical" href="%%SITE%%ideas/">
 <meta property="og:type" content="website">
@@ -1028,6 +1065,7 @@ IDEAS_TEMPLATE = '''<!doctype html>
         <li><a href="/nerdhistory/">NerdHistory episodes</a></li>
         <li><a href="/nerdnature/">NerdNature episodes</a></li>
         <li><a href="%%STORE%%">Store</a></li>
+        <li><a href="/privacy/">Privacy</a></li>
       </ul>
     </div>
     <p class="fine">Ideas are suggestions from viewers and are not a promise that a video will be made. The NerdVerse channels are independent, fan-made projects, not affiliated with any rights holder.</p>
@@ -1059,6 +1097,8 @@ def main():
     (HERE / "index.html").write_text(render(data, last_month_winner()))
     (HERE / "ideas" / "index.html").write_text(render_ideas())
     write_seo_files(episode_pages)
+    if ADSENSE_CLIENT:  # AdSense checks /ads.txt before it serves ads
+        (HERE / "ads.txt").write_text(f"google.com, {ADSENSE_CLIENT.replace('ca-', '')}, DIRECT, f08c47fec0942fa0\n")
     print(f"Wrote {HERE / 'index.html'}")
 
 

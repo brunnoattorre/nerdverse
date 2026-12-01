@@ -82,7 +82,7 @@ def foot():
                     for c in build.CHANNELS)
     return f'''<footer class="foot"><div class="wrap">
 <div class="foot-top"><div><h2>Pick the next fight</h2><a class="btn" href="/ideas/">Submit and vote</a></div>
-<ul>{chans}<li><a href="{build.STORE}">Store</a></li></ul></div>
+<ul>{chans}<li><a href="{build.STORE}">Store</a></li><li><a href="/privacy/">Privacy</a></li></ul></div>
 <div class="legal"><span>NerdVerse is independent and not affiliated with Marvel, DC, Paramount, Disney, Toho or any other rights holder. As an Amazon Associate we earn from qualifying purchases.</span>
 <span>&copy; {datetime.now():%Y} NerdScience</span></div>
 <div class="name" aria-hidden="true">NERDVERSE</div></div></footer>'''
@@ -94,7 +94,7 @@ def head(title, desc, url, image, jsonld, extra=""):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{e(title)}</title>
+{build.site_tags()}<title>{e(title)}</title>
 <meta name="description" content="{e(desc)}">
 <link rel="canonical" href="{url}">
 <meta property="og:type" content="{extra or 'website'}">
@@ -312,8 +312,41 @@ q.addEventListener('input',run);var p=new URLSearchParams(location.search).get('
     return head(title, LEDES[key][:155], url, f"{SITE}assets/og.jpg?v=2", ld) + body
 
 
+def privacy_page():
+    """The privacy policy AdSense review asks for: what the analytics, ads, sign-in and Amazon links do."""
+    url = f"{SITE}privacy/"
+    ld = {"@context": "https://schema.org", "@type": "WebPage", "name": "Privacy policy", "url": url,
+          "isPartOf": {"@id": f"{SITE}#site"}, "publisher": org_ref()}
+    body = f'''<body class="nerdscience">
+{nav()}
+<main>
+<header class="arc-hero"><div class="wrap"><h1>Privacy policy</h1>
+<p class="lede">What this site collects, why, and how to turn it off. Last updated {datetime.now():%-d %B %Y}.</p></div></header>
+<section class="wrap" style="max-width:46rem;padding-block:48px 72px;font-size:1.1rem;line-height:1.65">
+<h2>Analytics</h2>
+<p>We use Google Analytics to count visits and see which pages people read. It sets cookies and collects information such as the pages you view, how you arrived, your device and browser, and your approximate location. We use it only in aggregate to improve the site.</p>
+<h2>Advertising</h2>
+<p>We show ads from Google AdSense. Google and its partners use cookies to serve ads based on your visits to this and other websites. You can turn off personalized ads at <a href="https://adssettings.google.com">Google Ads Settings</a>, or opt out of some third-party vendors' cookies at <a href="https://www.aboutads.info/choices/">aboutads.info</a>. Learn <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from sites that use its services</a>.</p>
+<h2>Your consent</h2>
+<p>Visitors in the European Economic Area, the United Kingdom and Switzerland are asked for consent before analytics and advertising cookies are used, and can change that choice at any time from the privacy link in the consent message.</p>
+<h2>Ideas board</h2>
+<p>To suggest or vote for an idea you sign in with Google through Firebase. We store your display name, your submissions and your votes so the board can show them. We never see your password.</p>
+<h2>Amazon links</h2>
+<p>Episode pages link to products on Amazon. As an Amazon Associate we earn from qualifying purchases; Amazon may set its own cookies when you follow a link.</p>
+<h2>Contact</h2>
+<p>Questions about this policy can be sent through the <a href="https://www.youtube.com/@NerdScienceOfficial/about">NerdScience YouTube channel</a>.</p>
+</section>
+</main>
+{foot()}
+</body></html>'''
+    return head("Privacy policy | NerdVerse", "How NerdVerse uses analytics and advertising cookies, and how to opt out.",
+                url, f"{SITE}assets/og.jpg?v=2", ld) + body
+
+
 def render():
     eps = load()
+    (HERE / "privacy").mkdir(exist_ok=True)
+    (HERE / "privacy" / "index.html").write_text(privacy_page())
     pages = []
     for ch in build.CHANNELS:
         key, slug = ch["key"], SLUGS[ch["key"]]
