@@ -187,9 +187,12 @@ async function loadMonthly() {
     const leaders = s && s.month === thisMonth ? s.leaders : [];
     const wins = past.docs.map((d) => d.data());
     const lastWin = wins.find((w) => w.month === lastMonth);
-    const champ = lastWin || (wins[0] && wins[0].month < thisMonth ? wins[0] : null);
-    if (lastWin || !(s && s.month === lastMonth)) renderChamp(champ ? champ.month : lastMonth, champ, champ ? (champ.top3 || [champ]) : []);
-    else renderChamp(lastMonth, null, s.leaders);
+    // Until the monthly job decides last month, its final standings take the call-out, so the
+    // newest decided month is no longer on show and belongs in the past winners list.
+    const pending = !lastWin && s && s.month === lastMonth;
+    const champ = pending ? null : lastWin || (wins[0] && wins[0].month < thisMonth ? wins[0] : null);
+    if (pending) renderChamp(lastMonth, null, s.leaders);
+    else renderChamp(champ ? champ.month : lastMonth, champ, champ ? (champ.top3 || [champ]) : []);
     // maxres doesn't exist for every upload; YouTube serves a 120px grey placeholder instead of a 404
     $("champ").querySelectorAll(".champ-thumb img").forEach((img) => {
       const low = () => { if (!img.src.includes("hqdefault")) img.src = img.src.replace("maxresdefault", "hqdefault"); };
@@ -202,10 +205,11 @@ async function loadMonthly() {
           <span class="w-meta">${esc(CH[l.channel] || "")} · +${l.gained} votes this month · by ${esc(l.authorName)}</span></li>`).join("")}</ol>
           <p class="w-note">Standings update every morning. The winner is announced on the 1st.</p>`
         : `<p class="w-none">No votes this month yet. The idea with the most votes by the end of the month wins.</p>`);
-    $("winners").innerHTML = wins.slice(champ ? 1 : 0).map((w) =>
+    const past = wins.filter((w) => w !== champ);
+    $("winners").innerHTML = past.map((w) =>
       `<li><span class="w-d">${esc(fmtMonth(w.month, { month: "short", year: "numeric" }))}</span> ${w.videoId
-        ? `<a href="https://www.youtube.com/watch?v=${esc(w.videoId)}">${esc(w.title)}</a>` : esc(w.title)}${w.gained != null ? ` <span class="w-g">+${w.gained}</span>` : ""}</li>`).join("");
-    $("winners-h").hidden = wins.length <= (champ ? 1 : 0);
+        ? `<a href="${esc((CFG.episodes || {})[w.videoId] || `https://www.youtube.com/watch?v=${w.videoId}`)}">${esc(w.title)}</a>` : esc(w.title)}${w.gained != null ? ` <span class="w-g">+${w.gained}</span>` : ""}</li>`).join("");
+    $("winners-h").hidden = !past.length;
   } catch (e) { console.error(e); }
 }
 

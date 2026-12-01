@@ -3,6 +3,7 @@ name: Daily build
 on:
   schedule:
     - cron: "30 13 * * *"   # 13:30 UTC every day
+    - cron: "5 0 1 * *"     # 00:05 UTC on the 1st: decide last month's winner right away, so its video slots can be linked
   workflow_dispatch:       # "Run workflow" button for an instant refresh after an upload
   push:
     branches: [main]
