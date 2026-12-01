@@ -32,7 +32,7 @@ STORE = "https://nerdscience-official.myspreadshop.com"
 # GA_ID stays empty: setting it too would count every visit twice.
 GA_ID = ""
 GTM_ID = "GTM-TN7BPDQS"
-ADSENSE_CLIENT = ""
+ADSENSE_CLIENT = "ca-pub-7686513286294324"
 # EEA, UK and Switzerland: consent starts denied there until the visitor answers Google's
 # consent message (set up in AdSense > Privacy & messaging); everywhere else it starts granted.
 CONSENT_REGIONS = ["AT", "BE", "BG", "HR", "CY", "CZ", "DK", "EE", "FI", "FR", "DE", "GR", "HU", "IS", "IE",
