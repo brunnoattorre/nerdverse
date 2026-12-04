@@ -86,18 +86,49 @@ service cloud.firestore {
     // Email updates: one private document per person, keyed by their uid. The email must be the
     // verified address on their own Google sign-in. Only the owner and the admin can read it, and
     // nobody but the admin can delete it (people opt out by setting subscribed to false).
-    match /subscribers/{uid} {
-      allow read: if isAdmin() || (signedIn() && request.auth.uid == uid);
-      allow create, update: if signedIn() && request.auth.uid == uid
-        && request.auth.token.email_verified == true
-        && request.resource.data.keys().hasOnly(['uid', 'email', 'name', 'subscribed', 'source', 'updatedAt'])
-        && request.resource.data.uid == uid
+    // unsubToken is written by the newsletter job (service account); the unsubscribe link in each
+    // email carries it, and quoting it back as unsubProof is the only way in without signing in.
+    function subFields() {
+      return request.resource.data.uid == request.auth.uid
         && request.resource.data.email == request.auth.token.email
         && request.resource.data.subscribed is bool
         && request.resource.data.source in ['idea', 'toggle', 'backfill']
         && request.resource.data.updatedAt == request.time
         && goodText(request.resource.data.name, 0, 100);
+    }
+    match /subscribers/{uid} {
+      allow read: if isAdmin() || (signedIn() && request.auth.uid == uid);
+      allow create: if signedIn() && request.auth.uid == uid
+        && request.auth.token.email_verified == true
+        && request.resource.data.keys().hasOnly(['uid', 'email', 'name', 'subscribed', 'source', 'updatedAt'])
+        && subFields();
+      allow update: if (signedIn() && request.auth.uid == uid
+          && request.auth.token.email_verified == true
+          && request.resource.data.diff(resource.data).affectedKeys()
+               .hasOnly(['email', 'name', 'subscribed', 'source', 'updatedAt'])
+          && subFields())
+        || ('unsubToken' in resource.data
+          && request.resource.data.diff(resource.data).affectedKeys()
+               .hasOnly(['subscribed', 'unsubProof', 'updatedAt'])
+          && request.resource.data.subscribed == false
+          && request.resource.data.unsubProof == resource.data.unsubToken
+          && request.resource.data.updatedAt == request.time);
       allow delete: if isAdmin();
+    }
+
+    // The weekly newsletter. Drafts are written by the Friday job (service account); the admin
+    // reviews them on /admin/newsletter/ and can only change the subject, the note and the
+    // status. Sending and sent issues are frozen.
+    match /newsletters/{id} {
+      allow read: if isAdmin();
+      allow update: if isAdmin()
+        && !(resource.data.status in ['sending', 'sent'])
+        && request.resource.data.diff(resource.data).affectedKeys()
+             .hasOnly(['subject', 'note', 'status', 'reviewedAt'])
+        && request.resource.data.status in ['draft', 'test', 'approved', 'discarded']
+        && goodText(request.resource.data.subject, 5, 150)
+        && goodText(request.resource.data.note, 0, 1500);
+      allow create, delete: if false;
     }
 
     match /banned/{uid} {

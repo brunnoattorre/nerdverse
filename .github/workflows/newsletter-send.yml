@@ -1,0 +1,41 @@
+name: Newsletter send
+
+# Mails the newsletter issues approved (or asked a test of) on /admin/newsletter/.
+# Drafts are made by the Friday run of daily.yml; this job only sends.
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  id-token: write   # workload identity for Firestore
+
+concurrency:
+  group: newsletter-send
+  cancel-in-progress: false
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Sign in to Google Cloud (keyless, via workload identity)
+        uses: google-github-actions/auth@v2
+        with:
+          workload_identity_provider: projects/112765892803/locations/global/workloadIdentityPools/github/providers/github
+          service_account: ideas-winner@nerdscience-ideas.iam.gserviceaccount.com
+
+      - name: Send approved issues
+        env:
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          NEWSLETTER_ADDRESS: ${{ secrets.NEWSLETTER_ADDRESS }}
+        run: |
+          pip install --quiet google-cloud-firestore
+          python3 newsletter.py send

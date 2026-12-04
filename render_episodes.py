@@ -333,11 +333,11 @@ def privacy_page():
 <p>To suggest or vote for an idea you sign in with Google through Firebase. We store your display name, your submissions and your votes so the board can show them. We never see your password.</p>
 <h2 id="email">Email updates</h2>
 <p>When you submit an idea, we keep the email address of your Google account so we can tell you if your idea is picked and let you know when new NerdScience, NerdHistory and NerdNature videos come out. The box for this is ticked by default; untick it before you submit, or any time afterwards on the ideas board, and we stop. People who submitted ideas before December 2026 were added to these updates and can opt out the same way.</p>
-<p>Every email we send has an unsubscribe link. We use your address only for these updates, never show it on the site, and never sell it. We may use an email service to send the messages, which handles your address only on our behalf. To have your address deleted, unsubscribe from any email or contact us through the channel below.</p>
+<p>Our emails come from <a href="mailto:nerdsciencepartnerships@gmail.com">nerdsciencepartnerships@gmail.com</a>. Every email we send has an unsubscribe link. We use your address only for these updates, never show it on the site, and never sell it. We may use an email service to send the messages, which handles your address only on our behalf. To have your address deleted, unsubscribe from any email or write to us at the address below.</p>
 <h2>Amazon links</h2>
 <p>Episode pages link to products on Amazon. As an Amazon Associate we earn from qualifying purchases; Amazon may set its own cookies when you follow a link.</p>
 <h2>Contact</h2>
-<p>Questions about this policy can be sent through the <a href="https://www.youtube.com/@NerdScienceOfficial/about">NerdScience YouTube channel</a>.</p>
+<p>Questions about this policy, or requests to see or delete your data, can be sent to <a href="mailto:nerdsciencepartnerships@gmail.com">nerdsciencepartnerships@gmail.com</a> or through the <a href="https://www.youtube.com/@NerdScienceOfficial/about">NerdScience YouTube channel</a>.</p>
 </section>
 </main>
 {foot()}
@@ -346,8 +346,114 @@ def privacy_page():
                 url, f"{SITE}assets/og.jpg?v=2", ld) + body
 
 
+def _private(page):
+    """Admin and unsubscribe pages: kept out of search and given the ideas board's Firebase config."""
+    cfg = json.dumps({"firebase": build.FIREBASE, "admins": build.ADMINS}).replace("</", "<\\/")
+    return page.replace("</title>", '</title>\n<meta name="robots" content="noindex, nofollow">', 1).replace(
+        "</head>", f"<script>window.NV = {cfg};</script>\n</head>", 1)
+
+
+NEWSLETTER_CSS = """<style>
+.desk{max-width:84rem;padding-block:36px 72px}
+.desk-top{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:24px;font-weight:700}
+.desk-grid{display:grid;grid-template-columns:minmax(220px,280px) 1fr;gap:28px;align-items:start}
+@media (max-width:860px){.desk-grid{grid-template-columns:1fr}}
+#issues{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+#issues button{width:100%;text-align:left;background:var(--paper);border:3px solid var(--ink);padding:12px 14px;font:700 1rem var(--text);cursor:pointer;display:flex;justify-content:space-between;gap:8px;align-items:center}
+#issues button[aria-pressed=true]{background:var(--yellow);box-shadow:5px 5px 0 var(--ink)} /* taste-skill-ignore: comic print offset, site style */
+.st{font:400 .95rem/1 var(--display);letter-spacing:.04em;padding:.35em .5em .25em;color:var(--paper);background:var(--ink);white-space:nowrap}
+.st-draft{background:var(--blue)}.st-test,.st-approved,.st-sending{background:var(--red)}.st-sent{background:var(--green)}.st-discarded{background:#777}
+.ed{background:var(--paper);border:3px solid var(--ink);padding:22px;box-shadow:8px 8px 0 var(--ink)} /* taste-skill-ignore: comic print offset, site style */
+.ed h2{font-size:2.2rem;display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:8px}
+.ed label{display:block;font-weight:800;margin:16px 0 6px}
+.ed input,.ed textarea{width:100%;font:500 1rem/1.4 var(--text);padding:10px 12px;border:3px solid var(--ink);background:#fff;color:var(--ink)}
+.ed textarea{min-height:90px;resize:vertical}
+.facts{font-weight:700;font-size:.95rem}
+.warn{background:var(--yellow);border:3px solid var(--ink);padding:10px 14px;margin-top:14px;font-weight:700}
+.warn p+p{margin-top:6px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin:18px 0 6px}
+.actions .btn{font-size:1.2rem}
+.btn.armed{background:var(--red);color:var(--paper)}
+.btn.ghost{background:var(--paper)}
+.linkbtn{background:none;border:0;font:800 1rem var(--text);text-decoration:underline;cursor:pointer;color:inherit;padding:0}
+#msg{font-weight:800;min-height:1.4em}.bad{color:var(--red)}
+.widths{display:flex;gap:8px;margin:18px 0 10px}
+.widths button{border:3px solid var(--ink);background:var(--paper);font:400 1.05rem/1 var(--display);letter-spacing:.04em;padding:.45em .8em .35em;cursor:pointer}
+.widths button[aria-pressed=true]{background:var(--ink);color:var(--yellow)}
+.frame{background:var(--ink);padding:18px;border:3px solid var(--ink);overflow-x:auto}
+#preview{display:block;margin:0 auto;width:640px;max-width:100%;height:1400px;border:0;background:#141414}
+#e-events{margin:8px 0 0;padding-left:1.1em;font-size:.95rem}
+#e-events span{font-weight:800;color:var(--red)}
+</style>"""
+
+
+def newsletter_admin_page():
+    url = f"{SITE}admin/newsletter/"
+    body = f'''<body class="nerdscience">
+{nav()}
+<main>
+<header class="arc-hero"><div class="wrap"><h1>Newsletter desk</h1>
+<p class="lede">Every Friday the daily build drafts the week's issue. Read it here, add a note, send yourself a test, then approve it.</p></div></header>
+<section class="wrap desk">
+<div class="desk-top"><div id="auth"></div><span id="subs"></span></div>
+<p id="denied" hidden>This page is for the NerdVerse admin.</p>
+<div id="desk" class="desk-grid" hidden>
+  <aside><h2 style="font-size:2rem;margin-bottom:12px">Issues</h2><ul id="issues"></ul></aside>
+  <div id="editor" class="ed" hidden>
+    <h2><span id="e-id"></span><span id="e-status" class="st"></span></h2>
+    <p class="facts" id="e-facts"></p>
+    <div class="warn" id="e-warn" hidden></div>
+    <label for="e-subject">Subject line</label>
+    <input id="e-subject" maxlength="150">
+    <label for="e-note">Your note (optional, shows in a yellow box above the videos)</label>
+    <textarea id="e-note" maxlength="1500" placeholder="A line or two from you this week."></textarea>
+    <div class="actions">
+      <button class="btn ghost" id="save" type="button">Save</button>
+      <button class="btn ghost" id="test" type="button">Send me a test</button>
+      <button class="btn" id="approve" type="button">Approve and send</button>
+      <button class="linkbtn" id="discard" type="button">Discard</button>
+    </div>
+    <p id="msg" role="status"></p>
+    <details><summary style="font-weight:800;cursor:pointer;margin-top:8px">Upcoming releases in this issue (check the dates)</summary><ul id="e-events"></ul></details>
+    <div class="widths" role="group" aria-label="Preview width">
+      <button type="button" data-width="640px" aria-pressed="true">Desktop</button>
+      <button type="button" data-width="375px" aria-pressed="false">Phone</button>
+    </div>
+    <div class="frame"><iframe id="preview" title="Newsletter preview"></iframe></div>
+  </div>
+</div>
+</section>
+</main>
+{foot()}
+<script type="module" src="/admin/newsletter/newsletter.js"></script>
+</body></html>'''
+    ld = {"@context": "https://schema.org", "@type": "WebPage", "name": "Newsletter desk", "url": url}
+    return _private(head("Newsletter desk | NerdVerse", "Review the weekly NerdVerse newsletter.", url,
+                         f"{SITE}assets/og.jpg?v=2", ld)).replace("</head>", NEWSLETTER_CSS + "\n</head>", 1) + body
+
+
+def unsubscribe_page():
+    url = f"{SITE}unsubscribe/"
+    body = f'''<body class="nerdscience">
+{nav()}
+<main>
+<header class="arc-hero"><div class="wrap"><h1 id="u-head">Unsubscribing…</h1>
+<p class="lede" id="u-text">One moment.</p>
+<p style="margin-top:28px"><a class="btn" href="/">Back to NerdVerse</a></p></div></header>
+</main>
+{foot()}
+<script type="module" src="/unsubscribe/unsubscribe.js"></script>
+</body></html>'''
+    ld = {"@context": "https://schema.org", "@type": "WebPage", "name": "Unsubscribe", "url": url}
+    return _private(head("Unsubscribe | NerdVerse", "Stop NerdVerse emails.", url, f"{SITE}assets/og.jpg?v=2", ld)) + body
+
+
 def render():
     eps = load()
+    (HERE / "admin" / "newsletter").mkdir(parents=True, exist_ok=True)
+    (HERE / "admin" / "newsletter" / "index.html").write_text(newsletter_admin_page())
+    (HERE / "unsubscribe").mkdir(exist_ok=True)
+    (HERE / "unsubscribe" / "index.html").write_text(unsubscribe_page())
     (HERE / "privacy").mkdir(exist_ok=True)
     (HERE / "privacy" / "index.html").write_text(privacy_page())
     pages = []
