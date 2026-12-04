@@ -136,12 +136,17 @@ Reply with only this JSON:
   "url": "the official or reputable page you confirmed it on"}}]}}"""
 
 
+# Search only, no page fetches: release dates are in the results, and fetching pages cost
+# ~500K input tokens a week in the first run.
+EVENT_TOOLS = [{"type": "web_search_20260209", "name": "web_search", "max_uses": 8}]
+
+
 def events(now):
     import episodes  # Claude helpers (streaming, pause_turn resumes, JSON extraction)
     text, _ = episodes._turn(EVENTS_SYSTEM, EVENTS_ASK.format(
         today=now.strftime("%A, %B %-d, %Y"), start=now.strftime("%B %-d"),
         end=(now + timedelta(days=14)).strftime("%B %-d, %Y")),
-        tools=episodes.WEB_TOOLS, max_tokens=16000, label="events")
+        tools=EVENT_TOOLS, max_tokens=16000, label="events")
     rows = episodes._json(text).get("events", [])
     good = []
     for r in rows:
