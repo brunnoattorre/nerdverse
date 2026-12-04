@@ -213,6 +213,47 @@ async function loadMonthly() {
   } catch (e) { console.error(e); }
 }
 
+// ── Email updates ─────────────────────────────────────────────────────────
+// One private document per person (subscribers/{uid}), readable only by its owner and the admin.
+// The box starts ticked; whatever the person last chose is saved there and shown on their next visit.
+async function loadOptin() {
+  const box = $("f-optin");
+  box.checked = true;
+  if (!user) return;
+  const snap = await getDoc(doc(db, "subscribers", user.uid));
+  if (snap.exists()) box.checked = snap.data().subscribed !== false;
+}
+
+function saveOptin(on, source) {
+  return setDoc(doc(db, "subscribers", user.uid), { uid: user.uid, email: user.email, name: user.displayName || "",
+    subscribed: on, source, updatedAt: serverTimestamp() }, { merge: true });
+}
+
+async function changeOptin(ev) {
+  if (!user) return;
+  const on = ev.target.checked;
+  try {
+    await saveOptin(on, "toggle");
+    say($("optin-msg"), on ? "You'll get email updates." : "Done. We won't email you.");
+  } catch (e) { console.error(e); say($("optin-msg"), "Couldn't save that. Try again.", true); }
+}
+
+const csvCell = (v) => `"${String(v ?? "").replace(/"/g, '""')}"`;
+async function exportSubscribers() {
+  const msg = $("export-msg");
+  try {
+    const snap = await getDocs(query(collection(db, "subscribers"), where("subscribed", "==", true)));
+    const rows = snap.docs.map((d) => d.data()).filter((d) => d.email);
+    const csv = [["email", "name", "source", "updated"], ...rows.map((d) =>
+      [d.email, d.name, d.source, d.updatedAt?.toDate?.().toISOString() || ""])].map((r) => r.map(csvCell).join(",")).join("\n");
+    const a = Object.assign(document.createElement("a"), {
+      href: URL.createObjectURL(new Blob([csv], { type: "text/csv" })),
+      download: `nerdverse-subscribers-${new Date().toISOString().slice(0, 10)}.csv` });
+    a.click(); URL.revokeObjectURL(a.href);
+    say(msg, `${rows.length} subscribed.`);
+  } catch (e) { console.error(e); say(msg, "Couldn't export. Are you signed in as the admin?", true); }
+}
+
 // ── Submitting ────────────────────────────────────────────────────────────
 async function loadMine() {
   const box = $("mine");
@@ -227,14 +268,16 @@ async function loadMine() {
 async function submitIdea(ev) {
   ev.preventDefault();
   const f = ev.target, msg = $("submit-msg");
-  const title = f.title.value.trim(), details = f.details.value.trim();
+  const title = f.title.value.trim(), details = f.details.value.trim(), optin = f.optin.checked;
   if (title.length < 8) return say(msg, "Give the idea a title of at least 8 characters.", true);
   f.querySelector("button").disabled = true;
   try {
     await addDoc(collection(db, "ideas"), { title, details, channel: f.channel.value,
       authorUid: user.uid, authorName: shortName(user), status: "pending", votes: 0, createdAt: serverTimestamp() });
     f.reset();
+    f.optin.checked = optin;
     say(msg, "Got it! Your idea will show up here once it's approved.");
+    saveOptin(optin, "idea").catch(console.error);
     loadMine();
   } catch (e) { console.error(e); say(msg, "Couldn't submit that. Check the length and try again.", true); }
   finally { f.querySelector("button").disabled = false; }
@@ -295,6 +338,8 @@ async function linkVideo(form) {
 $("ideas").addEventListener("click", (e) => { const li = e.target.closest(".vote")?.closest(".idea"); if (li) toggleVote(li); });
 $("queue").addEventListener("click", (e) => { const b = e.target.closest("button[data-act]"); if (b) moderate(b); });
 $("submit-form").addEventListener("submit", submitIdea);
+$("f-optin").addEventListener("change", changeOptin);
+$("export-subs").addEventListener("click", exportSubscribers);
 $("champ").addEventListener("submit", (e) => { e.preventDefault(); linkVideo(e.target); });
 document.querySelectorAll("[data-sort]").forEach((b) => b.addEventListener("click", () => {
   sort = b.dataset.sort;
@@ -310,6 +355,7 @@ onAuthStateChanged(auth, async (u) => {
   await loadMyVotes().catch(console.error);
   loadIdeas();
   loadMine().catch(console.error);
+  loadOptin().catch(console.error);
   loadQueue().catch(console.error);
   loadMonthly();  // re-render so the admin sees the link-video box
 });

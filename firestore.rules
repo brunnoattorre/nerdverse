@@ -83,6 +83,23 @@ service cloud.firestore {
       allow write: if false;
     }
 
+    // Email updates: one private document per person, keyed by their uid. The email must be the
+    // verified address on their own Google sign-in. Only the owner and the admin can read it, and
+    // nobody but the admin can delete it (people opt out by setting subscribed to false).
+    match /subscribers/{uid} {
+      allow read: if isAdmin() || (signedIn() && request.auth.uid == uid);
+      allow create, update: if signedIn() && request.auth.uid == uid
+        && request.auth.token.email_verified == true
+        && request.resource.data.keys().hasOnly(['uid', 'email', 'name', 'subscribed', 'source', 'updatedAt'])
+        && request.resource.data.uid == uid
+        && request.resource.data.email == request.auth.token.email
+        && request.resource.data.subscribed is bool
+        && request.resource.data.source in ['idea', 'toggle', 'backfill']
+        && request.resource.data.updatedAt == request.time
+        && goodText(request.resource.data.name, 0, 100);
+      allow delete: if isAdmin();
+    }
+
     match /banned/{uid} {
       allow read, write: if isAdmin();
     }

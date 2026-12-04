@@ -934,6 +934,11 @@ IDEAS_TEMPLATE = '''<!doctype html>
 .subbox textarea{min-height:96px;resize:vertical}
 .subbox .btn{margin-top:18px}
 .hint{font-size:.9rem;font-weight:700;margin-top:6px}
+.subbox label.optin{display:flex;gap:10px;align-items:flex-start;font-weight:700;margin-top:16px}
+.subbox .optin input{width:22px;height:22px;flex:none;margin:1px 0 0;padding:0;accent-color:var(--ink)}
+.optin a{color:inherit}
+#optin-msg{font-size:.9rem;font-weight:700;min-height:1.2em;margin-top:4px}
+.admin-tools{display:flex;gap:16px;align-items:center;flex-wrap:wrap;margin:0 0 20px}
 #submit-msg,#board-status{font-weight:800;margin-top:12px}
 .bad{color:var(--red)}
 #mine h3{font-size:1.6rem;margin:24px 0 8px}
@@ -1025,6 +1030,9 @@ IDEAS_TEMPLATE = '''<!doctype html>
       <label for="f-details">Why it would be epic (optional)</label>
       <textarea id="f-details" name="details" maxlength="500"></textarea>
       <p class="hint">Ideas show up once they're approved. Vote for as many ideas as you like, once each.</p>
+      <label class="optin" for="f-optin"><input id="f-optin" name="optin" type="checkbox" checked>
+        <span>Email me when my idea is picked and when new videos come out. Uncheck to opt out any time. You must be 13 or older. <a href="/privacy/#email">How we use your email</a></span></label>
+      <p id="optin-msg" role="status"></p>
       <button class="btn" type="submit">Submit idea</button>
       <p id="submit-msg" role="status"></p>
     </form>
@@ -1048,6 +1056,8 @@ IDEAS_TEMPLATE = '''<!doctype html>
 <section class="admin" id="admin" hidden aria-labelledby="h-admin">
   <div class="wrap">
     <h2 id="h-admin">Waiting for approval</h2>
+    <div class="admin-tools"><button class="btn sm" id="export-subs" type="button">Export email subscribers (CSV)</button>
+      <span id="export-msg" role="status"></span></div>
     <ul id="queue"></ul>
   </div>
 </section>

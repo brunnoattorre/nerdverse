@@ -331,6 +331,9 @@ def privacy_page():
 <p>Visitors in the European Economic Area, the United Kingdom and Switzerland are asked for consent before analytics and advertising cookies are used, and can change that choice at any time from the privacy link in the consent message.</p>
 <h2>Ideas board</h2>
 <p>To suggest or vote for an idea you sign in with Google through Firebase. We store your display name, your submissions and your votes so the board can show them. We never see your password.</p>
+<h2 id="email">Email updates</h2>
+<p>When you submit an idea, we keep the email address of your Google account so we can tell you if your idea is picked and let you know when new NerdScience, NerdHistory and NerdNature videos come out. The box for this is ticked by default; untick it before you submit, or any time afterwards on the ideas board, and we stop. People who submitted ideas before December 2026 were added to these updates and can opt out the same way.</p>
+<p>Every email we send has an unsubscribe link. We use your address only for these updates, never show it on the site, and never sell it. We may use an email service to send the messages, which handles your address only on our behalf. To have your address deleted, unsubscribe from any email or contact us through the channel below.</p>
 <h2>Amazon links</h2>
 <p>Episode pages link to products on Amazon. As an Amazon Associate we earn from qualifying purchases; Amazon may set its own cookies when you follow a link.</p>
 <h2>Contact</h2>
