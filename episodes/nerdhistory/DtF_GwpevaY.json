@@ -1,0 +1,231 @@
+{
+ "headline": "Star Wars vs D-Day: Which Army Takes Omaha Beach?",
+ "meta_description": "Seven Star Wars forces hit Omaha Beach at 6:30 on D-Day. We grade each run F to S against MG42s, mortars and 88s. Which one can actually take the bluff?",
+ "dek": "We drop seven Star Wars forces, from one Rebel trooper to a Star Destroyer, onto Omaha Beach and grade what each achieves against the German defenses.",
+ "verdict": "A Star Destroyer takes Omaha cleanly because it never crosses the sand.",
+ "fights": [
+  {
+   "title": "Chapter 1: The Rebel Trooper",
+   "matchup": "Rebel trooper vs Omaha Beach defenders",
+   "winner": "German defenders",
+   "tier": "F",
+   "why": [
+    "The beach does the work before he fires. The bluff rises about 150 feet and is lined with 15 strong points, roughly 85 machine gun nests and an 88 mm gun at each end. Between the surf and the seawall lie hundreds of yards of open sand at low tide, covered by MG42s that fire around 1,200 rounds a minute each, with mortars waiting behind the bluff for anyone who hides.",
+    "His weapon is the wrong tool. Canon files the DH-17 as a close-combat pistol, the kind Rebel soldiers carry for fights aboard starships and on ground operations. Its optimal range is about 33 yards and its max is around 130. The nests are several hundred yards out and 150 feet up, so his three shots at a muzzle flash never get close and nobody up there even ducks.",
+    "He makes it four obstacles deep, one dash from the seawall, when a mortar round lands behind him. A 7.92 mm round leaves an MG42 at around 2,500 feet per second, and a Rebel trooper's black vest is no armor against it, so one vital hit ends him. He lasts about 90 seconds: outranged, unarmored, alone."
+   ]
+  },
+  {
+   "title": "Chapter 2a: Clone Troopers",
+   "matchup": "12 clone troopers vs Omaha Beach defenders",
+   "winner": "German defenders",
+   "tier": "D",
+   "why": [
+    "The clones fight like a unit, and it pays off. Helmet comms let them call ranges, and each carries a DC-15A blaster. Half the squad suppresses the nearest slit while the other half runs, then they swap. A gunner tracking one runner suddenly has bolts snapping past his slit, so his bursts go wide.",
+    "Armor only helps so much. Clone plastoid was built for blaster-era fights, and nobody ever tested it against a rifle round. We call a 7.92 mm bullet carrying about 3,600 joules a direct hit, not a bump. Some rounds skip off, but a sustained stream gets through, and white helmets keep dropping in the surf.",
+    "Nine of the 12 reach the seawall, which the Rebel never did. An MG42 has to swap its barrel every couple hundred rounds, and a crew is exposed for several seconds doing it. A clone puts a bolt through the slit each time, and two nests go quiet. Then an 88 in a concrete casemate, hidden from the water by wing walls, drops a shell on the clustered squad. Mortars walk in behind it and the wall becomes a trap. They bought real time and ground but couldn't hold it, so we score it a D."
+   ]
+  },
+  {
+   "title": "Chapter 2b: Stormtroopers",
+   "matchup": "Stormtrooper company vs Omaha Beach defenders",
+   "winner": "German defenders",
+   "tier": "F",
+   "why": [
+    "A full company of about 150 stormtroopers walks out of the surf like it's a parade. Nobody zigzags. For a few seconds the armor seems to work and rounds smack off the white chest plates. But at 20 rounds a second from an MG42, a few seconds of luck is all it gets.",
+    "Aim isn't the issue, range is. Canon argues about how well stormtroopers shoot, but it doesn't matter here. The Legends spec sheet gives the E-11 an optimum range of about 110 yards and a max around 330, and most nests are farther than that and 150 feet up. Their bolts splash into the bluff well below the slits.",
+    "Not one slit gets hit. Thirty or forty troopers get pinned at the hedgehogs, packed so tight the obstacles barely cover them. Mortars find the range with one short, one long, then one in the middle, and keep coming in a steady line until nothing moves. No nest is silenced and nobody is alive past the hedgehogs. That's an F."
+   ]
+  },
+  {
+   "title": "Chapter 3: Republic Infantry with Shields and Heavy Support",
+   "matchup": "Republic infantry, ARC troopers and squad shields vs Omaha Beach defenders",
+   "winner": "German defenders",
+   "tier": "C",
+   "why": [
+    "The gear that looks built for this beach fails first. Canon calls it a squad shield, a mobile ray shield, and says a portable shield deflects blaster fire but lets solid objects pass through. Star Wars has ray shields for energy and particle shields for fast solid objects. This one is a ray shield. It stops bolts, not bullets, and the Germans don't own a single blaster. The MG42 rounds go straight through the dome and the squad under it drops.",
+    "The heavy repeating blasters on tripods carry the run instead. They settle in behind the first hedgehogs and hammer the nearest slits until the German gunners flinch back, and the ARC troopers lead squad after squad forward on every flinch. Fire along one stretch actually thins out. A few squads reach the base of the bluff, where the nests above can't angle down far enough to hit them for about 30 seconds.",
+    "Mortars don't need line of sight. The German 81 mm throws a 7.7-pound bomb up to a mile and a half, fired high enough to drop almost straight down, so the bluff's lip shelters nobody. Canon says a well-thrown detonator can kill a portable shield because it passes through and takes out the generator and everyone inside, and a mortar is exactly that. The first falls through a dome onto a squad of eight, and the 88 at the end of the beach kills two more domes within a minute. They got closer than anyone before, thanks to the repeaters, not the shields. That's a C."
+   ]
+  },
+  {
+   "title": "Chapter 4a: The AT-STs",
+   "matchup": "Two AT-STs vs Omaha Beach defenders",
+   "winner": "German defenders",
+   "tier": "B",
+   "why": [
+    "Two AT-STs, each about 28 feet tall, step off a tank landing craft into a defense with no doctrine for a walking machine. A few German gunners stop shooting and just watch. The rest open fire and MG42 rounds ring off the plating, which fits canon: the AT-ST's armor repels small arms fire, though its guns only work against light targets at close range. The walkers stride up to the seawall and spend about two minutes putting bolts through slits and grenades into machine gun pits.",
+    "But the armor doesn't stop heavy ordnance, and Omaha has about 18 anti-tank guns. A 75 mm gun that has sat quiet in a gap in the bluff now fires. Canon even says where to aim: the armor doesn't cover the whole frame, and a hit on the exposed balance gyros under the cockpit can knock the walker over. The shell goes in right there and the first AT-ST pitches sideways.",
+    "The second takes hits from every gun that can bear. This is the walker that lost to Ewoks swinging logs in Return of the Jedi, and a 75 mm anti-tank shell is a much bigger log. They kill a lot of nests before they go down, which earns a B."
+   ]
+  },
+  {
+   "title": "Chapter 4b: The AT-AT Column",
+   "matchup": "Four AT-ATs with 160 stormtroopers vs Omaha Beach defenders",
+   "winner": "The AT-AT column, at the cost of one walker",
+   "tier": "A",
+   "why": [
+    "Four AT-ATs, each about 73 feet tall, walk out of the surf with nobody behind them. Canon gives each walker a troop bay for up to 40 soldiers, so 160 stormtroopers advance up the beach where no mortar can touch them. The 88 that broke the clones fires into the lead walker's flank and the shell glances off. That's the most powerful gun on the beach and it can't open a wound. Canon agrees: reference material says only the heaviest turbolaser weaponry can penetrate an AT-AT's main armor plating.",
+    "Canon also names two weak spots, the neck and the underbelly, and says vehicle-mounted blasters and portable missile launchers can hurt them. It never says whether a 1944 88 counts. We say yes. A heavy steel shell from that gun carries millions of joules, and the gun sees every walker side-on. The crew walks its aim from the flank up to the neck, and the third shell goes through. The head drops, the walker stops mid-stride, and it explodes with 40 troopers inside.",
+    "That's 1944's best punch on the ladder, and its last. The other three walkers now know what to look for, and both 88 bunkers are gone within a minute. They climb the draws with mortars rattling off their backs. At the top they can finally see the mortar pits behind the bluff, and the chin cannons clean them out. The bellies open and 120 stormtroopers step out behind the German line. The defenders abandon their guns and the beach falls, but the bill is one walker and 40 troopers. That's an A."
+   ]
+  },
+  {
+   "title": "Chapter 5: Orbital Firepower",
+   "matchup": "Star Destroyer vs Omaha Beach defenders",
+   "winner": "The Star Destroyer",
+   "tier": "S",
+   "why": [
+    "A Star Destroyer, a gray wedge about a mile long, sinks through the clouds at 6:29. Canon is fine with it, since Star Destroyers hang over cities and bombard them. One of the few guns on the beach built to shoot at the sky is a 20 mm flak gun, with an effective ceiling of about 3,500 feet, and the ship is higher. Every other German gunner just stops.",
+    "Spec sheets for the biggest turbolasers are enormous, far past anything a bluff can take. On screen, canon never fights like a spec sheet: three Star Destroyers needed a sustained barrage to flatten Tipoca City in The Bad Batch. A bluff doesn't need the max. A volley under 10 seconds touches it, and the bunkers, both 88s, the trenches, the wire and the mortar pits behind the crest turn to glass and vapor, while the beach below is left alone.",
+    "The Atlantic Wall took two years and about 22 million cubic yards of concrete, and this bluff held some of its toughest bunkers. It lasts 10 seconds against one ship. The open sand that killed the Rebel and broke the clones now costs zero seconds under fire, because nobody is shooting back. At 6:30 the real ramp drops onto a quiet beach, and the GI we found face down in the first run walks past his hedgehog alive. That's an S."
+   ]
+  }
+ ],
+ "takeaway": "Omaha Beach is a range and cover problem, and almost every Star Wars force fails it. Pistols and E-11s can't reach the bluff, shields stop bolts but not bullets or mortars, and walkers have known weak spots. The AT-AT column wins by paying one walker and 40 troopers. The Star Destroyer is the only rung that never has to cross the sand, so it takes the beach with no one shooting back.",
+ "entities": [
+  "Star Wars",
+  "Omaha Beach",
+  "D-Day",
+  "Normandy",
+  "June 6, 1944",
+  "Rebel trooper",
+  "DH-17 blaster pistol",
+  "Clone troopers",
+  "Phase one armor",
+  "DC-15A",
+  "Stormtroopers",
+  "E-11 blaster rifle",
+  "Ewoks",
+  "Republic infantry",
+  "ARC troopers",
+  "DC-17 pistols",
+  "Fives",
+  "Echo",
+  "Squad shield",
+  "Battlefront",
+  "AT-ST",
+  "AT-AT",
+  "Return of the Jedi",
+  "Star Destroyer",
+  "The Bad Batch",
+  "Tipoca City",
+  "MG42",
+  "81 mm mortar",
+  "88 mm gun",
+  "75 mm anti-tank gun",
+  "20 mm flak gun",
+  "Atlantic Wall",
+  "Star Wars Legends"
+ ],
+ "search_terms": [
+  "star wars vs d-day who wins",
+  "star wars army vs omaha beach",
+  "could stormtroopers take omaha beach",
+  "star destroyer vs normandy",
+  "AT-AT vs 88mm gun",
+  "clone troopers vs MG42",
+  "squad shield stop bullets star wars",
+  "star wars vs ww2 who would win"
+ ],
+ "sources": [
+  {
+   "title": "DH-17 blaster pistol",
+   "url": "https://starwars.fandom.com/wiki/DH-17_blaster_pistol",
+   "supports": "Close-combat pistol used aboard starships and on ground ops; 30 m optimal, 120 m max"
+  },
+  {
+   "title": "E-11 blaster rifle (Legends)",
+   "url": "https://starwars.fandom.com/wiki/E-11_blaster_rifle/Legends",
+   "supports": "E-11 optimum 100 m, max 300 m"
+  },
+  {
+   "title": "Deflector shield",
+   "url": "https://starwars.fandom.com/wiki/Deflector_shield",
+   "supports": "Portable shield blocks blasters, lets solids through; well-thrown detonator kills generator"
+  },
+  {
+   "title": "All Terrain Scout Transport",
+   "url": "https://starwars.fandom.com/wiki/All_Terrain_Scout_Transport",
+   "supports": "AT-ST armor stops small arms; exposed gyros under command module can topple it"
+  },
+  {
+   "title": "All Terrain Armored Transport (Galactic Civil War)",
+   "url": "https://starwars.fandom.com/wiki/All_Terrain_Armored_Transport_(Galactic_Civil_War)",
+   "supports": "AT-AT 22.5 m tall, 40-trooper bay, only heaviest turbolasers penetrate, neck/underbelly weak"
+  },
+  {
+   "title": "Heinrich Severloh (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Heinrich_Severloh",
+   "supports": "15 strongpoints and 85 machine gun nests at Omaha"
+  },
+  {
+   "title": "The MG-42 Light Machine Gun - Warfare History Network",
+   "url": "https://warfarehistorynetwork.com/article/the-mg-42-light-machine-gun/",
+   "supports": "MG42 muzzle velocity 2,480 ft/s; barrel change every 250 rounds"
+  },
+  {
+   "title": "8 cm Granatwerfer 34 (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/8_cm_Granatwerfer_34",
+   "supports": "3.5 kg (7.7 lb) bomb, 2.4 km (1.5 mi) max range"
+  },
+  {
+   "title": "2 cm FlaK 38 Anti Aircraft Gun - Australian War Memorial",
+   "url": "https://www.awm.gov.au/collection/C153291",
+   "supports": "Effective ceiling 3,500 feet"
+  },
+  {
+   "title": "Attack on Kamino",
+   "url": "https://starwars.fandom.com/wiki/Attack_on_Kamino",
+   "supports": "Three Venator-class Star Destroyers' sustained turbolaser fire brought down Tipoca City"
+  }
+ ],
+ "fact_check": {
+  "checked": 42,
+  "corrected": 11,
+  "notes": [
+   "DH-17: draft said Rebels carry it only for fights inside starships; canon says Rebel soldiers used it aboard starships or on ground operations. Range (30 m/120 m = about 33/130 yd) confirmed.",
+   "Rebel armor: draft said Rebels never got the Empire's armor, which couldn't be confirmed; now says his black vest is no armor against a rifle round.",
+   "DC-15A: draft called it the long-range big brother of the clone carbine; could not confirm that relationship, now just 'DC-15A blaster'.",
+   "Clone plastoid: draft quoted canon on impacts, heat and pressure and bolts going through; unconfirmed, softened to the point that it was never tested against rifle rounds.",
+   "MG42 barrel swap: draft said crew exposed up to 20 seconds; sources only support a pause of a few seconds (250-round barrel change confirmed), now 'several seconds'.",
+   "Stormtroopers: Legends 150-man company, Legends breastplate rating and Ewok arrows at Endor could not be confirmed; removed the attributions and kept the point that rounds find them within seconds.",
+   "Stormtrooper aim aside (Obi-Wan 'precise', 77% hit rate, Captain Arax) could not be confirmed; now says only that canon argues about their aim and range is what matters here.",
+   "Sand width: draft said about 300 yards at low tide; not confirmed, now 'hundreds of yards' (also in Chapter 5 callback).",
+   "King Tiger gun and shell numbers (23 lb, over 3,000 ft/s, 5 million J) could not be confirmed; now 'the most powerful gun on the beach' and 'millions of joules'.",
+   "Luke on Hoth: unconfirmed; replaced with the confirmed reference line that only the heaviest turbolasers penetrate AT-AT main armor.",
+   "Chapter 5: draft called the 20 mm flak the only anti-air gun on the bluff and placed it at the east end; now one of the few guns on the beach (3,500 ft ceiling confirmed). Rogue One/Jedha City line and the magnitude-10 earthquake and 200-gigaton figures could not be confirmed; replaced with a general statement about Star Destroyers over cities and 'enormous' spec sheets."
+  ]
+ },
+ "products": [
+  {
+   "name": "D-Day: June 6, 1944: The Climactic Battle of World War II",
+   "asin": "068480137X",
+   "kind": "book",
+   "why": "Ambrose's classic account of Omaha Beach and the German defenses the Star Wars forces face.",
+   "url": "https://www.amazon.com/dp/068480137X?tag=nerdscience-20"
+  },
+  {
+   "name": "LEGO Star Wars Imperial Star Destroyer 75252 Ultimate Collector Series",
+   "asin": "B07G3S9XPP",
+   "kind": "figure",
+   "why": "The Star Destroyer, the episode's biggest force, as a collectible model.",
+   "url": "https://www.amazon.com/dp/B07G3S9XPP?tag=nerdscience-20"
+  },
+  {
+   "name": "Star Wars The Black Series Phase I Clone Trooper Premium Electronic Helmet",
+   "asin": "B0GWRN52KN",
+   "kind": "gear",
+   "why": "Official Phase I clone trooper armor helmet, one of the seven forces.",
+   "url": "https://www.amazon.com/dp/B0GWRN52KN?tag=nerdscience-20"
+  }
+ ],
+ "video_id": "DtF_GwpevaY",
+ "video_title": "Which Star Wars Army Could Win WW2 D-Day?",
+ "channel": "history",
+ "published": "2026-12-06T12:00:17Z",
+ "duration": "PT19M49S",
+ "slug": "star-wars-vs-d-day-which-army-takes-omaha-beach",
+ "generated": "2026-12-06T21:36:04Z",
+ "model": "claude-sonnet-5-5"
+}
