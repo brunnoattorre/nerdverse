@@ -1,6 +1,11 @@
 {
   "science": [
     {
+      "id": "qhBwYPSsm60",
+      "title": "Robocop vs Terminator - Could Robocop Survive a T800 That Never Stops?",
+      "thumb": "https://i.ytimg.com/vi/qhBwYPSsm60/maxresdefault.jpg"
+    },
+    {
       "id": "kVzUff8lXq0",
       "title": "Predator vs Black Panther - Could One Predator Survive All of Wakanda?",
       "thumb": "https://i.ytimg.com/vi/kVzUff8lXq0/maxresdefault.jpg"
@@ -9,14 +14,14 @@
       "id": "mm-kmKEn3v0",
       "title": "Dr Doom vs Doomsday - Could Dr Doom Survive Superman's Killer?",
       "thumb": "https://i.ytimg.com/vi/mm-kmKEn3v0/maxresdefault.jpg"
-    },
-    {
-      "id": "NUwkwjycvTs",
-      "title": "X-Men vs Harry Potter - Could the X-Men Survive Voldemort at Hogwarts?",
-      "thumb": "https://i.ytimg.com/vi/NUwkwjycvTs/maxresdefault.jpg"
     }
   ],
   "history": [
+    {
+      "id": "LUjbdkFoAyc",
+      "title": "What If The Xenomorphs Invaded Earth in WW2? Shooting It Made It Worse",
+      "thumb": "https://i.ytimg.com/vi/LUjbdkFoAyc/maxresdefault.jpg"
+    },
     {
       "id": "CsUtAEAackY",
       "title": "Star Trek vs WW2 - Could ANY Army Survive an Invisible Klingon Fleet?",
@@ -26,14 +31,14 @@
       "id": "GYJRREJ0PWY",
       "title": "Could 6 Avengers Hold Constantinople Against 80,000 Ottomans?",
       "thumb": "https://i.ytimg.com/vi/GYJRREJ0PWY/maxresdefault.jpg"
-    },
-    {
-      "id": "DMKTEk38GlU",
-      "title": "What If The Transformers Fought WW2? Only 2 Weapons Could Hurt Them",
-      "thumb": "https://i.ytimg.com/vi/DMKTEk38GlU/maxresdefault.jpg"
     }
   ],
   "nature": [
+    {
+      "id": "WwmASWc2ve4",
+      "title": "Which Apex Predator Can Survive Starship Troopers Alien Bugs?",
+      "thumb": "https://i.ytimg.com/vi/WwmASWc2ve4/maxresdefault.jpg"
+    },
     {
       "id": "axb4vBoGKS4",
       "title": "Could The Predator Survive The Deadliest Dinosaurs Ever Alive?",
@@ -43,11 +48,6 @@
       "id": "gQ5vpW41uFE",
       "title": "Could a Neanderthal Beat Prime Mike Tyson?",
       "thumb": "https://i.ytimg.com/vi/gQ5vpW41uFE/maxresdefault.jpg"
-    },
-    {
-      "id": "iEW5ffzO4qQ",
-      "title": "Could a Neanderthal Win the World Series of Baseball?",
-      "thumb": "https://i.ytimg.com/vi/iEW5ffzO4qQ/maxresdefault.jpg"
     }
   ]
 }
