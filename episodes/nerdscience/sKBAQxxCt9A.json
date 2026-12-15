@@ -1,0 +1,200 @@
+{
+ "headline": "Batman vs Iron Man Suits: Who Wins and Why",
+ "meta_description": "Batman faces the Mark I, Mark VI, Mark XLV and Hulkbuster back to back with only prep and a utility belt. Where does his planning stop working? Tiers F to S.",
+ "dek": "Batman fights four MCU Iron Man armors in a row with only prep time and his belt, and each round gets a survival tier.",
+ "verdict": "Batman beats three suits, but the Hulkbuster's second suit ends his plan.",
+ "fights": [
+  {
+   "title": "Chapter 1: Mark I, The Metal Box",
+   "matchup": "Batman vs Iron Man Mark I",
+   "winner": "Batman",
+   "tier": "S",
+   "why": [
+    "The Mark I is a cave-built frame of hammered missile scrap, and it fights like one. The 2008 Iron Man film gives it flamethrowers, a single-shot missile in the left arm, rocket boots that burn out in seconds, and a chest reactor Tony rates at 3 gigajoules per second. That reactor only buys about 15 minutes. The suit was built to escape a cave, not to fight Batman.",
+    "It also has very limited visibility, so Tony sees through a mail-slot visor or not at all. Batman drops a smoke pellet and the visor goes useless. Sonic emitters then pull the suit left and right. Inertia does the rest: a heavy body with stiff joints can't stop one movement and start another quickly, and every swing costs it recovery time.",
+    "The suit does get its one missile, fired into the smoke at the scrape of a boot. It goes wide by a few yards, though the blast still throws Batman and scorches his cape. After that the missile is gone.",
+    "Batman skips the chest plate. In the film, a pistol round ricochets off that helmet and kills the man who fired it, and nothing on his belt is stronger. He goes around instead. He slips inside an overextended swing to the electric motor on the lower back, the part Tony never armored. A grapple line locks the right arm against its stiff elbow, and a Batarang into the motor housing cuts power to the leg belts. The cost is one scorched cape, so we score it an S."
+   ]
+  },
+  {
+   "title": "Chapter 2: Mark VI, The Flight Upgrade",
+   "matchup": "Batman vs Iron Man Mark VI",
+   "winner": "Batman",
+   "tier": "B",
+   "why": [
+    "The Mark VI is the first suit built around the element Tony synthesized in Iron Man 2, after his palladium core started poisoning him. It also owns the air. Its first repulsor blast only clips Batman's left shoulder, but it hits like a freight train and throws him into a pillar. In The Avengers, its direct successor, the Mark VII, blasts Thor flat onto the forest floor with a repulsor shot. A clean hit would end the round, so Batman stops trying to fight it in the open.",
+    "He runs for a maintenance corridor about 3 feet wide. Flight needs room to turn. At 100 mph and 9 g, a tight turn has a radius of about 75 feet. Nine g is also about the limit for a trained fighter pilot in a g-suit. The suit could take more, but the man inside can't. In a 3-foot corridor, the Mark VI is a man walking in very expensive boots.",
+    "An EMP is no answer. In The Avengers, Thor's lightning pushes Tony's Mark VII to 400% power. Nothing on Batman's belt hurts the armor, but the man inside still has to breathe, so Batman uses knockout gas. Smoke fills the corridor and sonic decoys rattle off the walls. Tony blasts shadows and burns a one-use laser on a decoy, cutting a line through the wall where a man would stand. Batman is in a recess above.",
+    "When the suit walks under him, he drops onto its back and copies Tony's own trick from the first Iron Man. Tony jumps on Stane's armor and rips out its targeting hookup, Stane yells that his targeting system is gone, and he has to open the armor to see. The movies never show inside a Mark VI's neck, but the helmet has to talk to the suit, and Batman bets that link sits where it did on Stane's armor. A Batarang into the gap blinds the display. Tony lifts the face plate to see, and a gas pellet bursts inside the helmet. Batman's cowl filters the rest.",
+    "Batman wins, but not cleanly. He ends the round with a racked shoulder and two cracked ribs, and that first shot would have ended the fight if it had landed straight. We score it a B."
+   ]
+  },
+  {
+   "title": "Chapter 3: Mark 45, The Thinking Suit",
+   "matchup": "Batman vs Iron Man Mark XLV",
+   "winner": "Batman",
+   "tier": "C",
+   "why": [
+    "The Mark XLV is the first armor to run FRIDAY. By Sokovia, JARVIS is part of Vision's mind. Its repulsors go through Batman's Kevlar weave like wet paper. Batman opens fast with a Batarang to the chest plate and a boot to the back of the knee. Neither hit dents anything, because both are questions. Then he tries the Mark VI trick of going for the neck, and the suit's forearm is already blocking the spot his hand was headed for.",
+    "FRIDAY doesn't wait to see. Predictive targeting logs your timing, your angle and how your weight shifts before a strike, then aims where you will be. A human reacts in about a quarter of a second. In Civil War, Tony tells FRIDAY to analyze Cap's fight pattern, and he's soon catching the shield. Batman has repeated his habits all his life, so the suit reads him quickly.",
+    "So Batman poisons the data. In machine learning, feeding a model bad examples on purpose is called data poisoning. He goes for the neck again and again, and after each failure he backs off to the same spot by the north wall. He even takes a graze across the ribs to sell it. FRIDAY learns that every retreat ends there, so the suit steps into the gap in front of the spot to cut him off.",
+    "That gap is the trap. Polished steel panels fill the model with extra Batmans. The floor in the gap is cut and propped on thin supports, and a ton of steel chain hangs overhead on a spool. Its release pin is tied to the same line as the supports. The suit steps in because it has been fighting on foot all round, since a punch blocks better with your feet planted. Batman pulls the grapple once, the floor drops, and the suit falls 12 feet in under nine-tenths of a second. The chain comes down on top of it.",
+    "The suit still gets one shot. A repulsor blast tears up through the chain and burns through Batman's left arm armor, and the arm hangs dead. He rides the grapple line into the pit on one good arm and drives a Batarang into the next seam. The result is the same cable, blindness, face plate and gas pellet as before. He wins, but he never controlled a single exchange, so we score it a C."
+   ]
+  },
+  {
+   "title": "Chapter 4: The Hulkbuster Class",
+   "matchup": "Batman vs Iron Man Hulkbuster (Mark 44 over Mark 43)",
+   "winner": "Iron Man (Mark 43 survives the Hulkbuster shell)",
+   "tier": "F",
+   "why": [
+    "The Hulkbuster stands 11 feet tall and is the heaviest armor in the MCU. In Johannesburg in Age of Ultron, it trades punches with the Hulk and pins him under a fist. It is also an add-on. Modules drop from the orbiting pod Veronica and lock around Tony's regular Mark 43. The arena has no sky, so there is no Veronica and no spare parts. The shell does have a reactor pack on its back, the one the Hulk rips off in that film. Batman's plan is to kill the pack, leave an 11-foot statue, and trap Tony inside.",
+    "He can't trade blows with it. Kinetic energy is half of mass times velocity squared, so doubling a punch's speed quadruples its energy. A 4,300-pound car at 30 mph carries about 175,000 joules. This suit throws punches that move the Hulk. The first fist splits the floor, and a wave of concrete slams Batman into a steel beam. His suit stops the shrapnel but not the energy behind it. Military medicine calls that behind-armor blunt trauma, and he is bleeding under plates that never cracked.",
+    "So he drags the fight into the collapsed north corner. Fallen steel and broken walls squeeze the space, and a haymaker jams in the twisted steel. For the first time all night the bigger machine is stuck. He grapples up its back, tears open the sealed pouch, and sets the breaching charge on the clamps holding the reactor pack. Those clamps release fast on purpose, because Veronica sends replacement parts mid-fight. The charge blows, the pack drops, and the shell's lights die.",
+    "The plan worked, and it still fails. The chest plate splits open and the Mark 43 climbs out of the dead shell like a man stepping out of a car. The shell was designed to come apart in a hurry, and it does. Batman has one working arm, no charge and no traps left, and the suit is 12 feet away. The simulation freezes one frame short of the killing blow. Batman only had a plan for one suit, and this fight needed two. We score it an F."
+   ]
+  }
+ ],
+ "takeaway": "Batman scores S, B, C, then F. Every win after the Mark I came from beating the man inside the armor: blinding him, gassing him, or trapping the AI that reads him. The Hulkbuster puts that man in a second suit, and Batman had planned for only one. His last charge killed the shell, and Tony stepped out of it. The plan didn't break. There just wasn't enough of it.",
+ "entities": [
+  "Batman",
+  "Iron Man",
+  "Tony Stark",
+  "Batcave",
+  "Mark I",
+  "Mark VI",
+  "Mark VII",
+  "Mark XLV",
+  "Mark 45",
+  "Mark XLIII",
+  "Mark 43",
+  "Mark XLIV",
+  "Hulkbuster",
+  "Veronica",
+  "FRIDAY",
+  "JARVIS",
+  "Vision",
+  "Ultron",
+  "Thor",
+  "Captain America",
+  "Obadiah Stane",
+  "Iron Monger",
+  "Hulk",
+  "Iron Man (2008)",
+  "Iron Man 2",
+  "The Avengers",
+  "Avengers: Age of Ultron",
+  "Captain America: Civil War",
+  "Battle of Sokovia",
+  "Johannesburg",
+  "Marvel Cinematic Universe",
+  "Batarang",
+  "Mark 48",
+  "palladium core",
+  "arc reactor"
+ ],
+ "search_terms": [
+  "batman vs iron man who would win",
+  "could batman beat iron man",
+  "batman vs iron man suits",
+  "batman vs hulkbuster",
+  "batman prep time vs iron man",
+  "batman vs iron man mark 45 friday",
+  "iron man mark 1 vs batman",
+  "batman vs iron man mcu survival tier"
+ ],
+ "sources": [
+  {
+   "title": "Arc Reactor - Marvel Cinematic Universe Wiki",
+   "url": "https://marvelcinematicuniverse.fandom.com/wiki/Arc_Reactor",
+   "supports": "Mark I reactor: three gigajoules per second, 'something big for fifteen minutes'"
+  },
+  {
+   "title": "Iron Man Mark I - Iron Man Wiki",
+   "url": "https://ironman.fandom.com/wiki/Iron_Man_Mark_I",
+   "supports": "Mark I flamethrowers, jet boots, single-shot left-arm missile, exposed lower-back electric motor driving leg belts"
+  },
+  {
+   "title": "Iron Man - Extras - Movie Morgue",
+   "url": "https://moviemorgue.fandom.com/wiki/Iron_Man_-_Extras",
+   "supports": "Terrorist's bullet ricochets off Mark I helmet and kills him"
+  },
+  {
+   "title": "The Iron Man Hall of Armors - Mark I",
+   "url": "https://www.tumblr.com/astoundingbeyondbelief/117524450369/the-iron-man-hall-of-armors-mark-i",
+   "supports": "Mark I has limited visibility and is slow-moving"
+  },
+  {
+   "title": "Iron Man Mark VI - Iron Man Wiki",
+   "url": "https://ironman.fandom.com/wiki/Iron_Man_Mark_VI",
+   "supports": "Mark VI is first armor with the new-element core that solved palladium poisoning (Iron Man 2)"
+  },
+  {
+   "title": "Iron Man Armor - Marvel Movies Wiki",
+   "url": "https://marvel-movies.fandom.com/wiki/Iron_Man_Armor",
+   "supports": "In The Avengers Tony blasts Thor to the forest floor; Thor's lightning powers the suit to 400% (Mark VII, used in The Avengers)"
+  },
+  {
+   "title": "Iron Man (2008) - Jeff Bridges as Obadiah Stane (IMDb)",
+   "url": "https://www.imdb.com/title/tt0371746/characters/nm0000313?ref_=tt_cl_t3",
+   "supports": "Stane's line 'You ripped out my targeting system'"
+  },
+  {
+   "title": "Mark 45 - Iron Man Wiki",
+   "url": "https://ironman.fandom.com/wiki/Mark_45",
+   "supports": "Mark XLV is the first armor with FRIDAY, integrated just before Sokovia"
+  },
+  {
+   "title": "Captain America: Civil War/Transcript",
+   "url": "https://movies.fandom.com/wiki/Captain_America:_Civil_War/Transcript",
+   "supports": "Tony tells FRIDAY to analyze Cap's fight pattern; shield catch follows in Siberia"
+  },
+  {
+   "title": "Mark XLIV - Hulkbuster - Iron Man Wiki",
+   "url": "https://ironman.fandom.com/wiki/Mark_XLIV_-_Hulkbuster",
+   "supports": "Hulkbuster is 11 ft, the heaviest MCU armor, modular over the Mark XLIII; Hulk rips off the back arc reactor pack"
+  }
+ ],
+ "fact_check": {
+  "checked": 24,
+  "corrected": 5,
+  "notes": [
+   "Draft said the Avengers suit that stuns Thor is the Mark VI; the suit in The Avengers is the Mark VII, so the line now credits the Mark VII (Mark VI's successor) with blasting Thor onto the forest floor.",
+   "Draft said Thor's lightning pushes 'this suit' (Mark VI) to 400%; it was the Mark VII in The Avengers, so the line now names it, keeping the point that electricity feeds Stark armor.",
+   "Draft said the Mark I has no heads-up display; only limited visibility is confirmed, so the line now says limited visibility with the mail-slot visor.",
+   "Draft said Tony rips the cable between Stane's helmet and suit and that Stane's armor kept the link in the same spot; only the 'ripped out my targeting system' line is confirmed, so the cable detail is softened and framed as Batman's bet.",
+   "Draft said Veronica swaps reactor packs mid-fight; sources confirm Veronica sends replacement parts, so 'packs' became 'replacement parts'."
+  ]
+ },
+ "products": [
+  {
+   "name": "Batman Hush: The 15th Anniversary Deluxe Edition",
+   "asin": "1401276490",
+   "kind": "book",
+   "why": "Iconic Batman story showing his prep, gadgets and tactics against powerful foes.",
+   "url": "https://www.amazon.com/dp/1401276490?tag=nerdscience-20"
+  },
+  {
+   "name": "Batman: The Dark Knight Returns",
+   "asin": "1563893428",
+   "kind": "comic",
+   "why": "Classic Batman story where he beats a stronger opponent with armor and planning.",
+   "url": "https://www.amazon.com/dp/1563893428?tag=nerdscience-20"
+  },
+  {
+   "name": "Iron Man [Blu-ray] (Robert Downey Jr., Jeff Bridges, Gwyneth Paltrow)",
+   "asin": "B00E5I2M8Q",
+   "kind": "film",
+   "why": "The MCU origin film: Tony Stark builds the Mark I and Mark III armors Batman faces.",
+   "url": "https://www.amazon.com/dp/B00E5I2M8Q?tag=nerdscience-20"
+  }
+ ],
+ "video_id": "sKBAQxxCt9A",
+ "video_title": "Batman vs Iron Man - Could Batman Survive All Iron Man Suits?",
+ "channel": "science",
+ "published": "2026-12-14T11:00:11Z",
+ "duration": "PT19M17S",
+ "slug": "batman-vs-iron-man-suits-who-wins-and-why",
+ "generated": "2026-12-15T11:00:28Z",
+ "model": "claude-sonnet-5-5"
+}
