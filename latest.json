@@ -1,39 +1,44 @@
 {
   "science": [
     {
+      "id": "cnnkiTnbOwE",
+      "title": "Who is Behind NerdScience? (Behind The Scenes + Weekly Updates)",
+      "thumb": "https://i.ytimg.com/vi/cnnkiTnbOwE/maxresdefault.jpg"
+    },
+    {
+      "id": "1dWQhOwQlgs",
+      "title": "Can John Constantine Survive 4 Nights in Horror's Worst Hotels?",
+      "thumb": "https://i.ytimg.com/vi/1dWQhOwQlgs/maxresdefault.jpg"
+    },
+    {
       "id": "L05sTZ1XGzY",
       "title": "Supernatural vs Krampus - Could Sam and Dean Survive Evil Santa?",
       "thumb": "https://i.ytimg.com/vi/L05sTZ1XGzY/maxresdefault.jpg"
-    },
-    {
-      "id": "Wx0daYKfWlI",
-      "title": "We Fixed Avengers: Doomsday (And Made It Good)",
-      "thumb": "https://i.ytimg.com/vi/Wx0daYKfWlI/maxresdefault.jpg"
-    },
-    {
-      "id": "jO47fNmcEzw",
-      "title": "Darth Vader vs Magneto - Could Vader Survive in a Metal Suit?",
-      "thumb": "https://i.ytimg.com/vi/jO47fNmcEzw/maxresdefault.jpg"
     }
   ],
   "history": [
     {
+      "id": "pzggVf5BNuE",
+      "title": "Who is Behind NerdHistory? (Behind The Scenes + Weekly Updates)",
+      "thumb": "https://i.ytimg.com/vi/pzggVf5BNuE/maxresdefault.jpg"
+    },
+    {
+      "id": "s1dQfZHqzGk",
+      "title": "Could the Modern US Army Conquer Avatar's Pandora?",
+      "thumb": "https://i.ytimg.com/vi/s1dQfZHqzGk/maxresdefault.jpg"
+    },
+    {
       "id": "WJLVqRl6M10",
       "title": "Which Ancient Army Could Survive The Walking Dead?",
       "thumb": "https://i.ytimg.com/vi/WJLVqRl6M10/maxresdefault.jpg"
-    },
-    {
-      "id": "6xEG6kw1vOg",
-      "title": "What If Harry Potter Fought in WW2?",
-      "thumb": "https://i.ytimg.com/vi/6xEG6kw1vOg/maxresdefault.jpg"
-    },
-    {
-      "id": "K-yvZ2oE4UI",
-      "title": "What If 10 WH40K Space Marines Fought the Battle of Stalingrad?",
-      "thumb": "https://i.ytimg.com/vi/K-yvZ2oE4UI/maxresdefault.jpg"
     }
   ],
   "nature": [
+    {
+      "id": "nyrPrrH9ulY",
+      "title": "Who is Behind NerdNature? (Behind The Scenes + Weekly Updates)",
+      "thumb": "https://i.ytimg.com/vi/nyrPrrH9ulY/maxresdefault.jpg"
+    },
     {
       "id": "XKbbWPoS0Mc",
       "title": "Could a Neanderthal Survive a Silverback Gorilla?",
@@ -42,12 +47,7 @@
     {
       "id": "2sUghPbDGPU",
       "title": "Which Dinosaur Could Survive the Xenomorph Queen?",
-      "thumb": "https://i.ytimg.com/vi/2sUghPbDGPU/sddefault.jpg"
-    },
-    {
-      "id": "k101jknN9CM",
-      "title": "Which Prehistoric Sea Monster Can Take Down The Kraken?",
-      "thumb": "https://i.ytimg.com/vi/k101jknN9CM/maxresdefault.jpg"
+      "thumb": "https://i.ytimg.com/vi/2sUghPbDGPU/hqdefault.jpg"
     }
   ]
 }
