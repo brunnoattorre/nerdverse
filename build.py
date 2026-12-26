@@ -127,8 +127,9 @@ def get(url, timeout=20):
 
 
 def is_compilation(title):
-    # re-cut marathons of older episodes; the page shows new episodes only
-    return bool(re.search(r"\bcompilation\b|\([^)]*\bmarathon\)", title, re.I))
+    # re-cut marathons of older episodes and behind-the-scenes / channel updates; the page shows new episodes only
+    return bool(re.search(r"\bcompilation\b|\([^)]*\bmarathon\)|behind\s*the\s*scenes|\bwho\s+is\s+behind\b"
+                          r"|\bweekly\s+updates?\b", title, re.I))
 
 
 def oembed_title(vid):
