@@ -1,11 +1,11 @@
 {
  "https://nerdscienceofficial.com/": {
-  "date": "2026-12-30",
-  "hash": "b16b8b9fea7d77aadc2160ed4157f93c5c5ae91f6655fbbf55546ceef1d05330"
+  "date": "2026-12-31",
+  "hash": "fe8e295996cf61c2f6b33398955c074b9f770ddc03f831c98a32c267ef935ee5"
  },
  "https://nerdscienceofficial.com/ideas/": {
-  "date": "2026-12-30",
-  "hash": "a60ff82bd56c974daae86d56475e766eb81756e21794bf46760f0182a8c9a259"
+  "date": "2026-12-31",
+  "hash": "8cdb0b691e88eac0eafd9564bda251a94d1e102a3963c069ccdb0ee3394f390f"
  },
  "https://nerdscienceofficial.com/nerdhistory/": {
   "date": "2026-12-30",
@@ -220,335 +220,343 @@
   "hash": "bf71d79d34092e4a5044b00e7de3d74729c5c487f652396f08eababd34fb9049"
  },
  "https://nerdscienceofficial.com/nerdnature/": {
-  "date": "2026-12-29",
-  "hash": "1a04f7ff6a562241ba5b646daa7765684599538e957e231c911bea8118b0726e"
+  "date": "2026-12-31",
+  "hash": "9e4a7f7c6464a9a4d08abe030c53c35c749ab1cf9378f4506faf34d70926e428"
+ },
+ "https://nerdscienceofficial.com/nerdnature/apex-predators-vs-pandora-who-wins-and-why/": {
+  "date": "2026-12-31",
+  "hash": "d6331f158530aad065975870f4ff58489c3366979946abba048a6877c2e14761"
  },
  "https://nerdscienceofficial.com/nerdnature/apex-predators-vs-pok-mon-who-survives-and-why/": {
-  "date": "2026-12-29",
-  "hash": "52711833329425b83161a7f2065b6aed58491bb8dbb67e19a493b32cdfa8b7e1"
+  "date": "2026-12-31",
+  "hash": "c43769e44f6e58c50228c5e120a26476de40d805c3637e39bebb095f0bd1d46f"
  },
  "https://nerdscienceofficial.com/nerdnature/apex-predators-vs-starship-troopers-bugs-who-survives/": {
-  "date": "2026-12-29",
-  "hash": "bbf8baefb9ab93670ea0b22631f86c9062a3f087481b41693c9bea1dfab7eb3c"
+  "date": "2026-12-31",
+  "hash": "9f74295ba063b3a1125c72ba226fae37de6c17e6c4d42c03a022ad296f6ee127"
  },
  "https://nerdscienceofficial.com/nerdnature/bull-moose-vs-ice-age-predators-who-wins-and-why/": {
-  "date": "2026-12-29",
-  "hash": "0f05e0df2b5499a26a1ac8babbf75da8aa7abe68a7e36806b4e0473a0f54f58c"
+  "date": "2026-12-31",
+  "hash": "19fa15f235a4c9547d0caeafca40a7776cf2634742cb4c9ee633136cad4cb0e3"
  },
  "https://nerdscienceofficial.com/nerdnature/could-a-neanderthal-win-the-world-series-tiers/": {
-  "date": "2026-12-29",
-  "hash": "03cf095f676566ebfa96748ac1cff2e70ce2cf288e2f6011ac9613d7eca86bb4"
+  "date": "2026-12-31",
+  "hash": "913e663d544a5741ff628a5ec2470d8a36fdfdea367bb949488eb19fd7426b6b"
  },
  "https://nerdscienceofficial.com/nerdnature/desert-animals-vs-dune-s-arrakis-who-survives-and-why/": {
-  "date": "2026-12-29",
-  "hash": "240ae2126d8e11465a2e3cd2ffb24fab41beb2fd8463890936c3f4869203474f"
+  "date": "2026-12-31",
+  "hash": "a3990c3afbf86829ec05d11615350ef36e04e75b72499021166be1a27d12dc63"
  },
  "https://nerdscienceofficial.com/nerdnature/dinosaur-earth-vs-ice-age-which-world-kills-mara/": {
-  "date": "2026-12-29",
-  "hash": "8fce7e843dd9a3b0d86716b345071cde60c5c687068d21c00c27c3719793f32b"
+  "date": "2026-12-31",
+  "hash": "07af1a732b231c5b7c73c16ab15ae915023eb9cea2d9398078d1dfad2d2a4740"
  },
  "https://nerdscienceofficial.com/nerdnature/dinosaurs-vs-xenomorph-queen-who-wins-and-why/": {
-  "date": "2026-12-29",
-  "hash": "089a3afa3802d4b7e443f14c8ac9983113c5d968e933f227acc73581b49b56b2"
+  "date": "2026-12-31",
+  "hash": "eb72047dddc4bb25dc1eae2e555fa165ade7cf7bb8c6077a73e349fc601a8793"
  },
  "https://nerdscienceofficial.com/nerdnature/dog-breeds-vs-wolf-pack-who-wins-and-why/": {
-  "date": "2026-12-29",
-  "hash": "5c34d79b9363e60076119472e0ee164b1415980b7350d3f6b2542598a6162666"
+  "date": "2026-12-31",
+  "hash": "3277e7f27110a578e62c4261c3e204735ce2e1e4168ddb3c782e2f6dc40bdd86"
  },
  "https://nerdscienceofficial.com/nerdnature/giant-hamster-vs-animal-control-who-survives-the-night/": {
-  "date": "2026-12-29",
-  "hash": "3dcd3d97154fce60de3b65188e2402c3030847d90e9b2b823f93ead20073a866"
+  "date": "2026-12-31",
+  "hash": "0198a5c7f226d6d0e2f1a5c58c8282d8eb08c8f201f7cc74c54eb70741ec7ac8"
  },
  "https://nerdscienceofficial.com/nerdnature/godzilla-vs-megalodon-can-any-sea-monster-hurt-him/": {
-  "date": "2026-12-29",
-  "hash": "23bc887a9f0eef4ea0c3b601d760e4b4bc1ec776a9079ce530d0469b5aa58f6b"
+  "date": "2026-12-31",
+  "hash": "9681f041a7b24b908c164ded38776fd65a6a627e1c16c503c8b37c18bb450c41"
  },
  "https://nerdscienceofficial.com/nerdnature/great-white-vs-orca-croc-squid-megalodon-who-wins/": {
-  "date": "2026-12-29",
-  "hash": "58782eda00925c44bda5d490587db46d276a720b0cb2cab0c6ce2d2312c971f2"
+  "date": "2026-12-31",
+  "hash": "0d36ea8f3086019951d8f05e6cd2693cc09781dfa4e8889fb387f299e9525ea7"
  },
  "https://nerdscienceofficial.com/nerdnature/grizzly-vs-every-werewolf-who-wins-and-why/": {
-  "date": "2026-12-29",
-  "hash": "572057a0cd88bb40c725eee568bf0de4a2be31ee063d70eb14ecf1879bd7a593"
+  "date": "2026-12-31",
+  "hash": "fb761403edd709e8c8421d162a4c07ff6c7d803726e3fa41fd22b04a3aad4ce4"
  },
  "https://nerdscienceofficial.com/nerdnature/modern-humans-vs-4-ancient-human-species-who-wins/": {
-  "date": "2026-12-29",
-  "hash": "905de54de022be08428951f070cc5e9055e7c38cfb8de1d0c662ad5c142c70f0"
+  "date": "2026-12-31",
+  "hash": "0329bb8b773703c4ee3f68a26e7ffd18ca5dc7719f799e04729b1a8e302b4977"
  },
  "https://nerdscienceofficial.com/nerdnature/neanderthal-vs-every-bear-who-wins-and-why/": {
-  "date": "2026-12-29",
-  "hash": "ddc656189fcfb67a0d50e32dc61fad66c76a6eeef978458eef59fe59abf642b8"
+  "date": "2026-12-31",
+  "hash": "c5747713f9cefd047f90ddb4648a42dba3c19a7eab5a1a79aa8bf22dba8e8c53"
  },
  "https://nerdscienceofficial.com/nerdnature/neanderthal-vs-olympians-who-wins-and-why/": {
-  "date": "2026-12-29",
-  "hash": "e0f4d5300c97082ebff4d1807a12714a58ce2197c4a126100c6cf997498b6104"
+  "date": "2026-12-31",
+  "hash": "82be951bdf39144f1491432bbca95c36c22b0671275015b2f7b2e49912955a46"
  },
  "https://nerdscienceofficial.com/nerdnature/neanderthal-vs-prime-mike-tyson-who-wins-and-why/": {
-  "date": "2026-12-29",
-  "hash": "6b66d3fa9086f54b1808a4284f5805a4ff6f97736ce60d20c408f01b564a0ec8"
+  "date": "2026-12-31",
+  "hash": "9facae06fead8b45023c37645b7de5e888a85265210f3c287b22c661d7de8dd7"
  },
  "https://nerdscienceofficial.com/nerdnature/neanderthal-vs-silverback-gorilla-who-wins-and-why/": {
-  "date": "2026-12-29",
-  "hash": "e25f197c1fa3dd91b40c8b2ef723371c682346ef995e4d23882f6bb2a504d815"
+  "date": "2026-12-31",
+  "hash": "868754cdcb323d522472a7e2d39ca1f966a5f0bc04bdcb47ee674bc2b489a693"
  },
  "https://nerdscienceofficial.com/nerdnature/neanderthal-vs-wwe-royal-rumble-who-wins-and-why/": {
-  "date": "2026-12-29",
-  "hash": "63a85ffd9f00f049fa3960e11a2b95fbc5fe4e982b075c275383d4ffddfa16de"
+  "date": "2026-12-31",
+  "hash": "3342fa499535b6c99b3d9939ef92349cba0e8a5c91537d6ac35740a8e4dfdaa0"
  },
  "https://nerdscienceofficial.com/nerdnature/polar-bear-vs-ice-age-animals-who-wins-and-why/": {
-  "date": "2026-12-29",
-  "hash": "2a9b6fba987111a52990eddebc96cb7970a8b3944a01f392acfc1bb26159f3c0"
+  "date": "2026-12-31",
+  "hash": "eff2cb5ffbdb8c1d2a85a59d033204be0adc92eee65166ca911de03008557396"
  },
  "https://nerdscienceofficial.com/nerdnature/predator-vs-t-rex-megalodon-utahraptors-who-wins/": {
-  "date": "2026-12-29",
-  "hash": "c9f38cf99dbfe9312039da0a2d4c349ab083dc3497ab20f3ac4a6b9754044248"
+  "date": "2026-12-31",
+  "hash": "f8db28dcdb9598f5555b89af2deb99a12795228e93707290a21e927a261d5cd3"
  },
  "https://nerdscienceofficial.com/nerdnature/prehistoric-sea-monsters-vs-the-kraken-who-wins/": {
-  "date": "2026-12-29",
-  "hash": "2d41e491cfb0cf2d36268ecf19660a0b2830253a8c73720abbd9684413ee0105"
+  "date": "2026-12-31",
+  "hash": "d286d4dde60290cbd281ad487ba6d8af10d6f1922fb8fa3977e7cc27b361e7f6"
  },
  "https://nerdscienceofficial.com/nerdnature/strongest-man-vs-bull-moose-who-wins-and-why/": {
-  "date": "2026-12-29",
-  "hash": "fc596a0762b41570662572e500a86a9e4be3cac3ee9a8932afe72e4988107500"
+  "date": "2026-12-31",
+  "hash": "1eca316cea15287ea472782f9d15f5d269926be672ec21dd6c1f3168944c0f18"
  },
  "https://nerdscienceofficial.com/nerdnature/swallowed-alive-anaconda-sperm-whale-mosasaur-croc/": {
-  "date": "2026-12-29",
-  "hash": "0aa1ae0f4fad7d19fcba0c58f6f8bf378abe87a7675c46ecf49910160217cee4"
+  "date": "2026-12-31",
+  "hash": "ee6358dca7c70a48832269bc5f78af45be1221a1c035ba309b6c11907ca821ff"
  },
  "https://nerdscienceofficial.com/nerdnature/t-rex-vs-megalodon-spinosaurus-more-who-wins/": {
-  "date": "2026-12-29",
-  "hash": "677b3e8d0759490f7fed241120c54bc011f3506a3c7002c186bf7b54960b6867"
+  "date": "2026-12-31",
+  "hash": "429beb702a2ece1b36277e9ba8109915f38632edc9d938b8604258b9272f1450"
  },
  "https://nerdscienceofficial.com/nerdnature/white-rhino-vs-ice-age-predators-who-wins-and-why/": {
-  "date": "2026-12-29",
-  "hash": "aad4480211d12ab267fec9b7e32c786d477211802ca16584f5a4b65be818c36e"
+  "date": "2026-12-31",
+  "hash": "2af351295358cf5f2473c7fdc599fba32254b2afbcffea3ef0898be45f1ff9c4"
  },
  "https://nerdscienceofficial.com/nerdnature/woolly-mammoth-vs-4-predators-who-wins-and-why/": {
-  "date": "2026-12-29",
-  "hash": "e7672689d9e8a969d042416b83656e769b3ef2d71d04615a9340353232c8ac4e"
+  "date": "2026-12-31",
+  "hash": "0e13f045aae4ab165aa9d8422c48a7fb0de07d9b5d6205204459897b986f6081"
  },
  "https://nerdscienceofficial.com/nerdnature/xenomorph-vs-dinosaurs-who-wins-and-why/": {
-  "date": "2026-12-29",
-  "hash": "4280059cfca48be7860eb3f7e22cbf32683d8888aa7e9f21ff4394ad02a0d5ac"
+  "date": "2026-12-31",
+  "hash": "efd2ee8c2847653f652caf16951cb70efc9b538eeef37a7dcc37348b419167ba"
  },
  "https://nerdscienceofficial.com/nerdscience/": {
-  "date": "2026-12-30",
-  "hash": "f09199caab46add573e89b3f61b3484689f1bcf226deabd1acdce7a244f9de37"
+  "date": "2026-12-31",
+  "hash": "c38b9377f1f041741ea3a6fcc8b8ed76f2d8eeb71df752c276683596494f4c8a"
  },
  "https://nerdscienceofficial.com/nerdscience/avengers-doomsday-rewrite-avengers-vs-doctor-doom/": {
-  "date": "2026-12-30",
-  "hash": "49eec12088528da65582e3069f3fad00ea02ba32911db2b7d8dc05a7df4310ef"
+  "date": "2026-12-31",
+  "hash": "61aa51656f4c02e625189bbb31b69e3d730f1b9f473e49c71654f2304629c136"
  },
  "https://nerdscienceofficial.com/nerdscience/avengers-vs-star-wars-who-wins-and-why/": {
-  "date": "2026-12-30",
-  "hash": "6d643d1a95cfbaba42574fc63279cb175a0b73b100e31e59811802d64489d6f0"
+  "date": "2026-12-31",
+  "hash": "1d801a7582fd5a297874daf46e4e563a28109f01e492c404bd954ef41ab45ac3"
  },
  "https://nerdscienceofficial.com/nerdscience/avengers-vs-the-last-of-us-who-survives-and-why/": {
-  "date": "2026-12-30",
-  "hash": "facc174a851708344400fe3cdeffdee9c5b1b4a75425879501ecdf7c99a5e566"
+  "date": "2026-12-31",
+  "hash": "418e40a0539eed3e05a1c4a99cad185c82de0c3853956e7643d7fdab7b09d08b"
  },
  "https://nerdscienceofficial.com/nerdscience/batman-vs-breaking-bad-who-wins-and-why/": {
-  "date": "2026-12-30",
-  "hash": "7dffff6aec8317e5232105f63a16734978cf5e98b0439d9426d86193228b118e"
+  "date": "2026-12-31",
+  "hash": "a28339fdc02183f9accc6ba12e8487776bd29640da70a68f6846956b9590cbc2"
  },
  "https://nerdscienceofficial.com/nerdscience/batman-vs-dexter-kira-jigsaw-ghostface-who-escapes/": {
-  "date": "2026-12-30",
-  "hash": "d9898f7c9d4c7fdac60608a64d9bd8f74e0a1875e01e0540404e48350c00e986"
+  "date": "2026-12-31",
+  "hash": "d96c45737614c4221cbe4726d8fa6c0b54411a6b240ac36276db986fc0330445"
  },
  "https://nerdscienceofficial.com/nerdscience/batman-vs-iron-man-suits-who-wins-and-why/": {
-  "date": "2026-12-30",
-  "hash": "07606e68925d564b5e15790dbb07c0bcec30aaa13d28848db15010697008ff74"
+  "date": "2026-12-31",
+  "hash": "3aa413bf88342f38dbea1a22f55ed5b7de0894a32e424990f951adacbeb5385c"
  },
  "https://nerdscienceofficial.com/nerdscience/batman-vs-moon-knight-who-wins-and-why/": {
-  "date": "2026-12-30",
-  "hash": "456f3e52eda5292f0265c3c9771a2e5d9a31067456f667eaa067b8952176bf3a"
+  "date": "2026-12-31",
+  "hash": "402f49c245ef614e65c69b1d2d736c2d9baf0e0019c33090782f2f8a3470cd91"
  },
  "https://nerdscienceofficial.com/nerdscience/ben-10-vs-justice-league-who-wins-and-why/": {
-  "date": "2026-12-30",
-  "hash": "b75a63981153da729a8a123dd6b60f1183b01c6d68fda8ec755548c6e22279bb"
+  "date": "2026-12-31",
+  "hash": "3a08be6b399816eca82b67d94c19cd1ac222db72643be22840d118ff6f052ea3"
  },
  "https://nerdscienceofficial.com/nerdscience/blade-vs-batman-villains-could-he-survive-gotham/": {
-  "date": "2026-12-30",
-  "hash": "231837658d34f87e94c90677add6eb39a7d3553d43b8045dd57d5c964964bc54"
+  "date": "2026-12-31",
+  "hash": "6ef897e9bad9bc588c2699a2ea545f528d3a4682f2249dadbb89f9c5ec2b6081"
  },
  "https://nerdscienceofficial.com/nerdscience/blade-vs-every-vampire-who-wins-and-why/": {
-  "date": "2026-12-30",
-  "hash": "1e888664171b1f74edbeb82e0b7309741dfaf8e56d6c7e9bf833b74a9a857da2"
+  "date": "2026-12-31",
+  "hash": "9d1d7b955295191e4a8fc35a9dc63fd554423279f24c4cb5912b311918718495"
  },
  "https://nerdscienceofficial.com/nerdscience/constantine-vs-4-horror-hotels-who-survives/": {
-  "date": "2026-12-30",
-  "hash": "9e96310533c1f9f19f785693197be2259694d7e8a0f1cd627cae2623bc45ab96"
+  "date": "2026-12-31",
+  "hash": "1ae72be963dfbf0d10db747f95afba4c9c3b7a2cedfbb58fd4aa8fc2ee84018f"
  },
  "https://nerdscienceofficial.com/nerdscience/darth-vader-vs-magneto-who-wins-and-why/": {
-  "date": "2026-12-30",
-  "hash": "e2b8531d2205d5d72caf2b5a902b1b3019a88bdb97424aa722ed02b057f48631"
+  "date": "2026-12-31",
+  "hash": "bb44d5c4b785684f6b35d91cba92ebd63cb5c3b15e03da3306aa6b8355ee2500"
  },
  "https://nerdscienceofficial.com/nerdscience/dc-heroes-vs-alien-who-lasts-longest-and-why/": {
-  "date": "2026-12-30",
-  "hash": "506b06a7595681567cdfebc3849385205bb514444ac7221f0dc8755fed6907f9"
+  "date": "2026-12-31",
+  "hash": "a1413ec7b48ed001b2c9369f560288c77faa41361e721bea22494d7bdcbfd0ec"
  },
  "https://nerdscienceofficial.com/nerdscience/doctor-doom-vs-doomsday-who-wins-and-why/": {
-  "date": "2026-12-30",
-  "hash": "0ad03b1742e36e574f31b29c92ce49004465c529b8d0b622a34863ff04e22760"
+  "date": "2026-12-31",
+  "hash": "2b26f3aa587017b5844c9acab2ba1f8bfeecadd4d10e3317883ff11f5d6559a2"
  },
  "https://nerdscienceofficial.com/nerdscience/doctor-doom-vs-invincible-who-wins-and-why/": {
-  "date": "2026-12-30",
-  "hash": "cf4e5b5357dc7df698651d6a5472cde007491d171737922af1b72c5833eef358"
+  "date": "2026-12-31",
+  "hash": "374a7c7da963a4ffc7c67f9dccf5a551063071808cbbd6a9b4af6f2e816a7ed4"
  },
  "https://nerdscienceofficial.com/nerdscience/doctor-doom-vs-lex-luthor-who-wins-and-why/": {
-  "date": "2026-12-30",
-  "hash": "a40a0102ef866ff3c743a441cf158169d7ccbe152d81f1243853dc8497b478d1"
+  "date": "2026-12-31",
+  "hash": "043b577d31d849bf1c0c6cd19fcd43476b5f3acedced591e87fcbb911da7e07d"
  },
  "https://nerdscienceofficial.com/nerdscience/green-arrow-vs-hawkeye-who-wins-and-why/": {
-  "date": "2026-12-30",
-  "hash": "e35038b257ed5d6d3a620797b7fee8f0bdb9be6802940f7ff9f713ca9228b6c8"
+  "date": "2026-12-31",
+  "hash": "f5b4b1dd776b833d61758e5c8c7c3ef555398e04f1969800b326f68b3f168202"
  },
  "https://nerdscienceofficial.com/nerdscience/homelander-vs-avengers-who-wins-and-why/": {
-  "date": "2026-12-30",
-  "hash": "91047aef3819e1e62e31f2001194b2ddebbcb159b616f82bde607da56ef323e9"
+  "date": "2026-12-31",
+  "hash": "eeadb3b3dc218737ab432f99e56f0315c2258c8bef94199453f635355e171ea0"
  },
  "https://nerdscienceofficial.com/nerdscience/hulk-vs-doomsday-who-wins-and-why/": {
-  "date": "2026-12-30",
-  "hash": "02a9d8aa1a2f07ef7bb12897472f3fcb79729b2a09f5b03fabc0ff52a9c44117"
+  "date": "2026-12-31",
+  "hash": "a367a3662a8663b962c72f16aeb92902755e8519a1f4a7d4ecccaaaffaea1239"
  },
  "https://nerdscienceofficial.com/nerdscience/hulk-vs-gotham-who-wins-and-why/": {
-  "date": "2026-12-30",
-  "hash": "12b339865f9f8bead41fe5e9eb5799b2bfe118dd0dea1231e3b34a8df9295acd"
+  "date": "2026-12-31",
+  "hash": "9cadbdc9eba046b133484e978322608015988c8dbe55b4a617768d47df1ea902"
  },
  "https://nerdscienceofficial.com/nerdscience/jason-bourne-vs-john-wick-who-wins-and-why/": {
-  "date": "2026-12-30",
-  "hash": "1528a9615a6ecdab87e0bb50d923c04915ba46150aeba9e1b96bb3cb692c6b5f"
+  "date": "2026-12-31",
+  "hash": "884630f45d6ad1c80e1741f696cbfd0ba52b45ecea77a99bdb09edbc7bcbe3e7"
  },
  "https://nerdscienceofficial.com/nerdscience/jason-voorhees-vs-batman-villains-who-wins-and-why/": {
-  "date": "2026-12-30",
-  "hash": "b11d863ceee2ff0cf88c12fcfc277d8f1e51cbf9d72b86205007b223f96d2dcd"
+  "date": "2026-12-31",
+  "hash": "4eaa4f5c1022ccac8ea3ae1bf73a86d96993ef1affb91458ff1885380eeb0cf0"
  },
  "https://nerdscienceofficial.com/nerdscience/joker-and-bane-vs-gta-6-s-vice-city-who-wins/": {
-  "date": "2026-12-30",
-  "hash": "771da68fe8bbc02b45aaee1b40f31fdf911d8d338b1f15dc87b4c325f7ba49bc"
+  "date": "2026-12-31",
+  "hash": "1942579e12c17ec73df8087121c329b49aaa3d5983fd5c0e4acf6f60d0221479"
  },
  "https://nerdscienceofficial.com/nerdscience/justice-league-vs-doctor-doom-who-wins-and-why/": {
-  "date": "2026-12-30",
-  "hash": "c877664fb0693d4f45a0db27d156d773bd828bff70830355c6a5f12b91f7d360"
+  "date": "2026-12-31",
+  "hash": "ea2649745e243bfea17fab141c0e474473a1df47533f0e246e89279159e27401"
  },
  "https://nerdscienceofficial.com/nerdscience/justice-league-vs-thanos-who-wins-and-why/": {
-  "date": "2026-12-30",
-  "hash": "6c52d96660b221888b9be6da21ed1952f701e9717f0f6501345f9a9dfa355dcd"
+  "date": "2026-12-31",
+  "hash": "c88bcc497f2887bdf8ab496d8dc62a1f09bb3edcef76acb60df509cb3e1d4607"
  },
  "https://nerdscienceofficial.com/nerdscience/kratos-vs-doom-slayer-who-wins-and-why/": {
-  "date": "2026-12-30",
-  "hash": "baafb5566f2cf52ae4a21a9c2fc51668909c018ab1a41279efe020e3d17d8d3b"
+  "date": "2026-12-31",
+  "hash": "cd691193afad60b4daf395f072a590c38a9b8cda1a3b8e3f0c3ebaaed755843a"
  },
  "https://nerdscienceofficial.com/nerdscience/kratos-vs-superman-villains-who-wins-and-why/": {
-  "date": "2026-12-30",
-  "hash": "cf1803027723046a1f74c20c4902f53874234f1d4e13a89af7d421e4eff2b237"
+  "date": "2026-12-31",
+  "hash": "0d4473560b78fc33dda3b21a0aa604f86d26c26dd21f2efaa5e1fc38b0d071c7"
  },
  "https://nerdscienceofficial.com/nerdscience/lord-of-the-rings-vs-harry-potter-who-wins-and-why/": {
-  "date": "2026-12-30",
-  "hash": "4fba851173972e83220f61d8ac0e5fac89239ccb29bbed2de91d8b1a5ebf01f4"
+  "date": "2026-12-31",
+  "hash": "cfe89ec77a4ae7e84859dc01f26be7cb91242b469d04da47b64a7603596a5b31"
  },
  "https://nerdscienceofficial.com/nerdscience/lord-of-the-rings-vs-predator-who-makes-it-out-alive/": {
-  "date": "2026-12-30",
-  "hash": "67e2bda4854cb9044655511a31aa1b9600be8b3976e468e4d88fa579f611749b"
+  "date": "2026-12-31",
+  "hash": "4c6efb2519d17f9d64deb8779ed6dbcafd6879df6ac21dcdf09599ca5fc5be3f"
  },
  "https://nerdscienceofficial.com/nerdscience/marvel-heroes-vs-clayface-who-survives-and-why/": {
-  "date": "2026-12-30",
-  "hash": "bde19507239bdddfe0163f7daadaffb7350e0f649c76c0102aa86197a46147ab"
+  "date": "2026-12-31",
+  "hash": "f5cd8ebe51df18c05c246cc44703fbd8e4adca43077d96e1e6484b73f13ada10"
  },
  "https://nerdscienceofficial.com/nerdscience/pennywise-vs-ghost-rider-who-wins-and-why/": {
-  "date": "2026-12-30",
-  "hash": "9f815d5effe17a00358d1cd03d21fa996626d4128db139d08f8b11f4603197b3"
+  "date": "2026-12-31",
+  "hash": "2b82cefe830b567ac4f535c778dc85fd47cff744cec3b414b1ac38689886576b"
  },
  "https://nerdscienceofficial.com/nerdscience/predator-vs-black-panther-who-wins-and-why/": {
-  "date": "2026-12-30",
-  "hash": "42a5f62ab80a82ebf3a1c40da7c5a7d4491e5461b86f3f53dbadf4a5882139f3"
+  "date": "2026-12-31",
+  "hash": "d869d5fb7df7005f7485710d938853b3fb83453d32e703c72123f1a06d3734a6"
  },
  "https://nerdscienceofficial.com/nerdscience/purge-in-gotham-can-batman-survive-the-night/": {
-  "date": "2026-12-30",
-  "hash": "6245c2fc68fed17995d0689694af28894a6e3b4bdcaef8f95226cad8a9f1d229"
+  "date": "2026-12-31",
+  "hash": "418df3ec93505855a7cd4a722e830c6ac481e514ec2d92ed666d8a89c9023020"
  },
  "https://nerdscienceofficial.com/nerdscience/rambo-vs-predator-who-wins-and-why/": {
-  "date": "2026-12-30",
-  "hash": "47e423cb1fe4efbd3b6cb4a528b600b2874dfb756020abed1f157df31ae95db3"
+  "date": "2026-12-31",
+  "hash": "f9c31ec4ffcffa9dd925b85593859a5930c342cbeb3c70b4ae533d3acd2b0592"
  },
  "https://nerdscienceofficial.com/nerdscience/robocop-vs-terminator-who-wins-and-why/": {
-  "date": "2026-12-30",
-  "hash": "8b447dcbf8ead7e44558716447b639f22ec0abf79b31975b9f3db5440e6af97a"
+  "date": "2026-12-31",
+  "hash": "9082fa1f9e7d8f59478ccc3b62199f1a3202ff81fc91c1484c2a0487aa74e7c5"
  },
  "https://nerdscienceofficial.com/nerdscience/saitama-vs-avengers-thanos-who-wins-and-why/": {
-  "date": "2026-12-30",
-  "hash": "1f0a9b62a334ea6764aa20967d6f99a8ead223434d2bb481a4bd712ed7e1432f"
+  "date": "2026-12-31",
+  "hash": "fccb1dd43cda1c9dc333fef01536ae074fae94f2b05d6b9ce19bab88454e619d"
  },
  "https://nerdscienceofficial.com/nerdscience/saitama-vs-every-hulk-who-wins-and-why/": {
-  "date": "2026-12-30",
-  "hash": "856ead0e4673b830a7e54ee49469f806060dd8cb00051b94b4c0ba8c365f0efa"
+  "date": "2026-12-31",
+  "hash": "4ed661edca5db8ad83c265eba6c0fac84e9282fddbb5fbf93f0f96d01ca8003d"
+ },
+ "https://nerdscienceofficial.com/nerdscience/scooby-doo-vs-silent-hill-who-escapes-and-why/": {
+  "date": "2026-12-31",
+  "hash": "be2dbb3a9aa76cffcccbaa5476720547b2ab9a85fdf8c38ded1a627c4f15e1e0"
  },
  "https://nerdscienceofficial.com/nerdscience/superman-vs-avengers-and-galactus-who-wins-and-why/": {
-  "date": "2026-12-30",
-  "hash": "982e17352367aecd5a0b147a20626d02a100b692d93073aef1e94e218955e368"
+  "date": "2026-12-31",
+  "hash": "dc5e27149882e7ec1c64d8f63968af67d0d2b614bc6eb9e67dd23c5bc27c95c6"
  },
  "https://nerdscienceofficial.com/nerdscience/superman-vs-god-doom-can-he-end-secret-wars/": {
-  "date": "2026-12-30",
-  "hash": "c96b6af8c3b2ce7a021d59166083349c36cbd2886cb0d13618459742a020805a"
+  "date": "2026-12-31",
+  "hash": "1cfb20143ca326c139659659242363847abe5a9411f6cdabfaf76c7842811f7b"
  },
  "https://nerdscienceofficial.com/nerdscience/superman-vs-sentry-who-wins-and-why/": {
-  "date": "2026-12-30",
-  "hash": "9666dc430666ac080600627efe8be9b82a75e3442006c8c623e53df59737a3e2"
+  "date": "2026-12-31",
+  "hash": "1c3aa3f8bdb6d9cc750afc785d68706be89203bc917c957e6881a109f33781b2"
  },
  "https://nerdscienceofficial.com/nerdscience/superman-vs-silver-surfer-who-wins-and-why/": {
-  "date": "2026-12-30",
-  "hash": "c56244573fadd142bd51ded86be41b4633607599ec364aa20da47bfc718059af"
+  "date": "2026-12-31",
+  "hash": "4677aef9ed9f625741d734b9c0bbb1ccb792e67f0575ffdca5b812581e1ce771"
  },
  "https://nerdscienceofficial.com/nerdscience/superman-vs-x-men-villains-who-wins-and-why/": {
-  "date": "2026-12-30",
-  "hash": "002b93024423a082c0175dd127e59fa5138ad93bf9f6c762a96962c9e434ff41"
+  "date": "2026-12-31",
+  "hash": "ef2a05929267add24592d8c83102b1ffa6fb152a96d67ac4c828ec8416343ad0"
  },
  "https://nerdscienceofficial.com/nerdscience/supernatural-vs-fnaf-can-sam-and-dean-survive/": {
-  "date": "2026-12-30",
-  "hash": "6dc03812b475259f7a93512ea8ffe9d6859665af903bb730ded0a4786ca6a851"
+  "date": "2026-12-31",
+  "hash": "c91bedf5607a2bf59e19f584859771b267094c18b9b5d349094299d68423a289"
  },
  "https://nerdscienceofficial.com/nerdscience/supernatural-vs-jeepers-creepers-who-wins-and-why/": {
-  "date": "2026-12-30",
-  "hash": "6912258fe15fce04b22f56104d5b917ab29c609e899781a8c936498cc95f552d"
+  "date": "2026-12-31",
+  "hash": "a60ed7f25115647f17f021e1875f159658a7913c3b9ee92bb1fe64d11c9f7f44"
  },
  "https://nerdscienceofficial.com/nerdscience/supernatural-vs-krampus-who-wins-and-why/": {
-  "date": "2026-12-30",
-  "hash": "0b861b0fb88bfea7c27988949753dd88f291da054b04d025ca7db5eb8d2b4080"
+  "date": "2026-12-31",
+  "hash": "3370480c1fe2ebf121e1bba9d7b419e253ea52680e5b8fbe31ad8beb62d78793"
  },
  "https://nerdscienceofficial.com/nerdscience/supernatural-vs-the-ring-who-wins-and-why/": {
-  "date": "2026-12-30",
-  "hash": "e6b0e8f805b5f57d1fcd8f543f84c80cb9a720079fc50e7f348c4c5fdd46a5f8"
+  "date": "2026-12-31",
+  "hash": "966087537746605b01904612b87df48038216b68a921c0b8a0364b092fff9e53"
  },
  "https://nerdscienceofficial.com/nerdscience/terminator-vs-batman-villains-who-wins-and-why/": {
-  "date": "2026-12-30",
-  "hash": "a2d3b1014ff50de53e68c0cdcf6c132c7a6e7d12ec85aa3ce8976527170af282"
+  "date": "2026-12-31",
+  "hash": "b19fd0a4f46be30344fa72dfa209f1e8ceddcfaafcd180b627f6175e1f9d91f8"
  },
  "https://nerdscienceofficial.com/nerdscience/the-boys-vs-spider-man-villains-who-wins-and-why/": {
-  "date": "2026-12-30",
-  "hash": "22281058ec35684dd7830039fab716c832f3ed1b48c872216c766774cc5a09b2"
+  "date": "2026-12-31",
+  "hash": "76e42511803a8eebf9e8188b38b39d2e87866bc77db6481e65c139aa07e85164"
  },
  "https://nerdscienceofficial.com/nerdscience/tmnt-vs-predator-who-wins-and-why/": {
-  "date": "2026-12-30",
-  "hash": "4cac5cea258a45d76e813621fbfade36ff8e0c15e37030a6e547ce545774bdc1"
+  "date": "2026-12-31",
+  "hash": "c25b51ebcb1a1e6363d2875e49c1fca293017d6f3ab0e53a396af5c1c40325bc"
  },
  "https://nerdscienceofficial.com/nerdscience/winchesters-vs-freddy-krueger-who-wins-and-why/": {
-  "date": "2026-12-30",
-  "hash": "a530640eb15a9c4afa4435a447a5d8099ef409e784f33bfd7845a08f64ad0cbd"
+  "date": "2026-12-31",
+  "hash": "6239cb9f80d7ea206c14439f06f7e8d60718df8bb1e31b2e66995daebc8ce348"
  },
  "https://nerdscienceofficial.com/nerdscience/wolverine-vs-deathstroke-who-wins-and-why/": {
-  "date": "2026-12-30",
-  "hash": "fa22281361543b61ac649c8d1685767dbd8cc3d9f6bf57aa27649ea63c3e418a"
+  "date": "2026-12-31",
+  "hash": "5b26a42fab93d8dd647e2740c28ab56a8e2cf22d5588cf9eb5a98d2eb9853277"
  },
  "https://nerdscienceofficial.com/nerdscience/wolverine-vs-omni-man-can-logan-survive-viltrumites/": {
-  "date": "2026-12-30",
-  "hash": "70a400524eff9ce9061dcc8107d2b664335e943bb5ad9acd1431e1b36f25e479"
+  "date": "2026-12-31",
+  "hash": "67dabcafe3242f951d77dca3f825a31f14fafec2f6a8797436a0c65302da97a0"
  },
  "https://nerdscienceofficial.com/nerdscience/wolverine-vs-street-fighter-who-wins-and-why/": {
-  "date": "2026-12-30",
-  "hash": "f2e395cbba4ca4dcb77e09d319074d31e82b0f24e261ef5817315f6b042624d2"
+  "date": "2026-12-31",
+  "hash": "0d24aa93ead052353500bcb410155d2a6102266016bf9cb70e66f8ca50175fce"
  },
  "https://nerdscienceofficial.com/nerdscience/x-men-vs-harry-potter-who-wins-and-why/": {
-  "date": "2026-12-30",
-  "hash": "0242cf8aa4813ffcee31f6f7931c527ed71d4162fb1dc9146ce1155b124fbc25"
+  "date": "2026-12-31",
+  "hash": "24716ed05f6aca0fc739a8d9c41499fae3cfae8ffa46506f6da8ba87e3b9a877"
  }
 }
